@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29 23:25:08",
+  "generated_at": "2026-11-29 23:43:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,9 +8,9 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 3056.5,
+  "total_active_seconds": 3067.1,
   "categories": {
-    "oi_study": 1764.4,
+    "oi_study": 1775.1,
     "coding": 256.8,
     "games": 0.0,
     "video_entertainment": 0.0,
@@ -76,7 +76,7 @@
     },
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 905.4
+      "seconds": 916.1
     },
     {
       "app": "Weixin.exe",

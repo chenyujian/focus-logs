@@ -33,13 +33,14 @@ if "%AW_OK%"=="1" goto :aw_done
 
 call :ts
 >>"%LOG%" echo [%TS%] WARN ActivityWatch API unreachable at %AW_URL%
-set "AWQT=%LOCALAPPDATA%\Programs\ActivityWatch\aw-qt.exe"
-if not exist "%AWQT%" goto :aw_dead
-tasklist /fi "imagename eq aw-qt.exe" 2>nul | find /i "aw-qt.exe" >nul
-if not errorlevel 1 goto :aw_wait
+set "AWROOT=%LOCALAPPDATA%\Programs\ActivityWatch"
+if not exist "%AWROOT%\aw-server\aw-server.exe" goto :aw_dead
 call :ts
->>"%LOG%" echo [%TS%] INFO starting aw-qt.exe (self-heal)
-start "" "%AWQT%" --autostart
+>>"%LOG%" echo [%TS%] INFO self-heal: starting ActivityWatch modules (aw-qt tray cannot start on a locked session)
+call :ensure_proc aw-server
+call :sleep 8
+call :ensure_proc aw-watcher-window
+call :ensure_proc aw-watcher-afk
 
 :aw_wait
 set /a TRY=0
@@ -170,6 +171,19 @@ del /q "%TSF%" >nul 2>&1
 exit /b %RC%
 
 rem ---------- helpers ----------
+rem Start an ActivityWatch module unless it is already running (hidden, detached).
+:ensure_proc
+tasklist /fi "imagename eq %~1.exe" 2>nul | find /i "%~1.exe" >nul
+if not errorlevel 1 (
+  call :ts
+  >>"%LOG%" echo [%TS%] INFO %~1 already running
+  exit /b 0
+)
+powershell -NoProfile -NonInteractive -Command "Start-Process -FilePath '%AWROOT%\%~1\%~1.exe' -WindowStyle Hidden" >nul 2>&1
+call :ts
+>>"%LOG%" echo [%TS%] INFO started %~1
+exit /b 0
+
 rem Run a network git command: try the local proxy first (github.com is often
 rem unreachable directly on this network), then fall back to a direct connection.
 rem Logs both attempts; returns the exit code of the attempt that succeeded.

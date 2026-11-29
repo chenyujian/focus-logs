@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29 23:43:04",
+  "generated_at": "2026-11-29 23:45:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 3067.1,
+  "total_active_seconds": 3093.4,
   "categories": {
     "oi_study": 1775.1,
     "coding": 256.8,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 1035.3
+    "other": 1061.5
   },
   "game_sessions": [],
   "top_domains": [
@@ -97,6 +97,10 @@
     {
       "app": "explorer.exe",
       "seconds": 71.6
+    },
+    {
+      "app": "LockApp.exe",
+      "seconds": 43.3
     },
     {
       "app": "SpeedBall.exe",

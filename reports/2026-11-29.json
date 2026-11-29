@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29 23:20:12",
+  "generated_at": "2026-11-29 23:22:38",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 3041.4,
+  "total_active_seconds": 3047.1,
   "categories": {
-    "oi_study": 1750.4,
+    "oi_study": 1755.0,
     "coding": 256.8,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 1034.2
+    "other": 1035.3
   },
   "game_sessions": [],
   "top_domains": [
@@ -76,7 +76,7 @@
     },
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 891.5
+      "seconds": 896.1
     },
     {
       "app": "Weixin.exe",
@@ -84,7 +84,7 @@
     },
     {
       "app": "clash-verge.exe",
-      "seconds": 183.4
+      "seconds": 184.5
     },
     {
       "app": "devcpp.exe",

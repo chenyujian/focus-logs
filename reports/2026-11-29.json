@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29 19:58:02",
+  "generated_at": "2026-11-29 20:13:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,32 +8,54 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 941.5,
+  "total_active_seconds": 1336.7,
   "categories": {
-    "oi_study": 427.2,
+    "oi_study": 599.4,
     "coding": 0.0,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 514.3
+    "other": 737.3
   },
   "game_sessions": [],
-  "top_domains": [],
+  "top_domains": [
+    {
+      "domain": "newtab",
+      "seconds": 140.6,
+      "category": "other",
+      "browsers": [
+        "CHROME",
+        "EDGE"
+      ]
+    },
+    {
+      "domain": "chromewebstore.google.com",
+      "seconds": 36.2,
+      "category": "other",
+      "browsers": [
+        "EDGE"
+      ]
+    }
+  ],
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 413.6
-    },
-    {
-      "app": "Weixin.exe",
-      "seconds": 235.5
-    },
-    {
-      "app": "clash-verge.exe",
-      "seconds": 174.1
+      "seconds": 570.1
     },
     {
       "app": "msedge.exe",
-      "seconds": 66.8
+      "seconds": 260.5
+    },
+    {
+      "app": "Weixin.exe",
+      "seconds": 236.7
+    },
+    {
+      "app": "clash-verge.exe",
+      "seconds": 175.2
+    },
+    {
+      "app": "SpeedBall.exe",
+      "seconds": 41.8
     }
   ]
 }

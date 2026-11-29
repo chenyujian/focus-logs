@@ -15,7 +15,13 @@ if (-not (Test-Path -LiteralPath $bat)) {
 try {
     $p = Start-Process -FilePath 'cmd.exe' `
                        -ArgumentList '/c', ('"' + $bat + '"') `
-                       -WindowStyle Hidden -Wait -PassThru
+                       -WindowStyle Hidden -PassThru
+    # WaitForExit() waits for cmd.exe ONLY. Do NOT use Start-Process -Wait here:
+    # it also waits for descendants, and the batch may launch ActivityWatch modules,
+    # which would keep this wrapper (and therefore the task instance) alive forever.
+    # A never-ending instance + MultipleInstancesPolicy=IgnoreNew silently blocks
+    # every later 15-min trigger (this is the 0x800710E0 failure mode).
+    $p.WaitForExit()
     exit $p.ExitCode
 } catch {
     exit 1

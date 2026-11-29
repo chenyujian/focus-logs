@@ -125,18 +125,16 @@ call :ts
 >>"%LOG%" echo [%TS%] INFO export produced no diff (stats unchanged); nothing to commit
 
 :git_pull
-git pull --rebase --autostash origin main >"%OUTF%" 2>&1
-set "PLRC=%ERRORLEVEL%"
+call :find_proxy
 call :ts
->>"%LOG%" echo [%TS%] pull --rebase --autostash origin main exit=%PLRC%
-if exist "%OUTF%" type "%OUTF%" >>"%LOG%"
+if defined PROXY (>>"%LOG%" echo [%TS%] local proxy detected: %PROXY%) else (>>"%LOG%" echo [%TS%] no local proxy detected, using direct connection)
+
+call :gitnet pull --rebase --autostash origin main
+set "PLRC=%ERRORLEVEL%"
 if not "%PLRC%"=="0" goto :pull_failed
 
-git push origin main >"%OUTF%" 2>&1
+call :gitnet push origin main
 set "PHRC=%ERRORLEVEL%"
-call :ts
->>"%LOG%" echo [%TS%] push origin main exit=%PHRC%
-if exist "%OUTF%" type "%OUTF%" >>"%LOG%"
 if not "%PHRC%"=="0" goto :push_failed
 
 set "HEAD_SHA="
@@ -172,6 +170,37 @@ del /q "%TSF%" >nul 2>&1
 exit /b %RC%
 
 rem ---------- helpers ----------
+rem Run a network git command: try the local proxy first (github.com is often
+rem unreachable directly on this network), then fall back to a direct connection.
+rem Logs both attempts; returns the exit code of the attempt that succeeded.
+:gitnet
+set "NRC=1"
+if not defined PROXY goto :gitnet_direct
+call :ts
+git -c http.proxy=%PROXY% %* >"%OUTF%" 2>&1
+set "NRC=%ERRORLEVEL%"
+>>"%LOG%" echo [%TS%] git %* via proxy %PROXY% exit=%NRC%
+if exist "%OUTF%" type "%OUTF%" >>"%LOG%"
+if "%NRC%"=="0" exit /b 0
+:gitnet_direct
+call :ts
+git %* >"%OUTF%" 2>&1
+set "NRC=%ERRORLEVEL%"
+>>"%LOG%" echo [%TS%] git %* direct exit=%NRC%
+if exist "%OUTF%" type "%OUTF%" >>"%LOG%"
+exit /b %NRC%
+
+rem Detect a local HTTP/SOCKS proxy port (Clash Verge etc.) and store host:port in PROXY.
+:find_proxy
+set "PROXY="
+for %%P in (1087 7890 7897 7891 10809 1080) do (
+  if not defined PROXY (
+    powershell -NoProfile -NonInteractive -Command "try { $c = New-Object System.Net.Sockets.TcpClient; $c.Connect('127.0.0.1', %%P); $c.Close(); exit 0 } catch { exit 1 }" >nul 2>&1
+    if not errorlevel 1 set "PROXY=127.0.0.1:%%P"
+  )
+)
+exit /b 0
+
 :ts
 powershell -NoProfile -NonInteractive -Command "'{0:yyyy-MM-dd HH:mm:ss}' -f (Get-Date)" >"%TSF%" 2>nul
 set /p TS=<"%TSF%"

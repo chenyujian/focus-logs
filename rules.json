@@ -1,0 +1,169 @@
+{
+  "browser_apps": [
+    "chrome.exe",
+    "msedge.exe",
+    "chrome",
+    "msedge",
+    "google chrome",
+    "microsoft edge"
+  ],
+  "game_merge_gap_seconds": 300,
+  "min_item_seconds": 30,
+  "categories": {
+    "oi_study": {
+      "label": "💻 OI 刷题与网课",
+      "domains": [
+        "oilibaitian.cn",
+        "www.oilibaitian.cn",
+        "haoba.vip",
+        "www.haoba.vip",
+        "luogu.com.cn",
+        "www.luogu.com.cn",
+        "atcoder.jp",
+        "kenkoooo.com",
+        "codeforces.com",
+        "gesp.ccf.org.cn",
+        "oi-wiki.org",
+        "127.0.0.1",
+        "localhost"
+      ],
+      "apps": [
+        "wemeetapp.exe",
+        "classin.exe",
+        "dingtalk.exe",
+        "zoom.exe"
+      ],
+      "title_keywords": [
+        "信奥李拜天",
+        "好吧",
+        "haoba",
+        "洛谷",
+        "atcoder",
+        "codeforces",
+        "gesp",
+        "oi 教练",
+        "oi教练",
+        "deepseek harness",
+        "数学实验室",
+        "腾讯会议",
+        "classin"
+      ]
+    },
+    "coding": {
+      "label": "⌨️ 编程与开发工具",
+      "domains": [
+        "cppreference.com",
+        "en.cppreference.com",
+        "zh.cppreference.com",
+        "github.com"
+      ],
+      "apps": [
+        "devcpp.exe",
+        "code.exe",
+        "clion64.exe",
+        "devenv.exe",
+        "windowsterminal.exe",
+        "wt.exe",
+        "powershell.exe",
+        "cmd.exe",
+        "deepseek-harness.exe",
+        "antigravity.exe",
+        "notepad++.exe"
+      ],
+      "title_keywords": [
+        "dev-c++",
+        "visual studio code",
+        ".cpp",
+        "c++学习",
+        "oi-coach"
+      ]
+    },
+    "games": {
+      "label": "🎮 游戏进程与游戏网页",
+      "domains": [
+        "4399.com",
+        "www.4399.com",
+        "7k7k.com",
+        "poki.com",
+        "crazygames.com",
+        "roblox.com",
+        "minecraft.net",
+        "mcmod.cn",
+        "aternos.org",
+        "playit.gg",
+        "store.steampowered.com"
+      ],
+      "apps": [
+        "minecraft.exe",
+        "minecraftlauncher.exe",
+        "steam.exe",
+        "steamwebhelper.exe",
+        "wegame.exe",
+        "epicgameslauncher.exe",
+        "robloxplayerbeta.exe",
+        "yuanshen.exe",
+        "starrail.exe",
+        "hmcl.exe",
+        "pcl.exe",
+        "plain craft launcher",
+        "bakaxl.exe",
+        "prismlauncher.exe",
+        "badlion",
+        "lunar client"
+      ],
+      "title_keywords": [
+        "minecraft",
+        "我的世界",
+        "hmcl",
+        "plain craft launcher",
+        "pcl2",
+        "steam",
+        "roblox",
+        "4399",
+        "poki",
+        "原神",
+        "崩坏",
+        "mc-server"
+      ],
+      "java_game_apps": [
+        "javaw.exe",
+        "java.exe"
+      ]
+    },
+    "video_entertainment": {
+      "label": "📺 视频与泛娱乐网页",
+      "domains": [
+        "bilibili.com",
+        "www.bilibili.com",
+        "search.bilibili.com",
+        "douyin.com",
+        "www.douyin.com",
+        "youtube.com",
+        "www.youtube.com",
+        "kuaishou.com",
+        "v.qq.com",
+        "iqiyi.com",
+        "youku.com",
+        "tieba.baidu.com",
+        "zhihu.com",
+        "xiaohongshu.com",
+        "weibo.com"
+      ],
+      "apps": [
+        "bilibili.exe",
+        "douyin.exe",
+        "qqlive.exe",
+        "cloudmusic.exe"
+      ],
+      "title_keywords": [
+        "哔哩哔哩",
+        "bilibili",
+        "抖音",
+        "youtube",
+        "腾讯视频",
+        "爱奇艺",
+        "小红书"
+      ]
+    }
+  }
+}

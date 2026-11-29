@@ -1,0 +1,8 @@
+# 透明学习与屏幕时间账本
+
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db
+logs/

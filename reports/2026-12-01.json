@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01 22:00:02",
+  "generated_at": "2026-12-01 22:15:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 3257.2,
+  "total_active_seconds": 3607.6,
   "categories": {
-    "oi_study": 2024.1,
+    "oi_study": 2258.2,
     "coding": 2.1,
-    "games": 239.8,
+    "games": 241.8,
     "video_entertainment": 0.0,
-    "other": 991.3
+    "other": 1105.4
   },
   "game_sessions": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "domain": "oilibaitian.cn",
-      "seconds": 197.3,
+      "seconds": 204.5,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -57,7 +57,7 @@
     },
     {
       "domain": "www.oilibaitian.cn",
-      "seconds": 38.3,
+      "seconds": 44.5,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -67,23 +67,27 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 1784.4
+      "seconds": 2007.2
     },
     {
       "app": "msedge.exe",
-      "seconds": 779.4
+      "seconds": 792.8
     },
     {
       "app": "java.exe",
       "seconds": 174.8
     },
     {
+      "app": "explorer.exe",
+      "seconds": 164.9
+    },
+    {
       "app": "Grok Bot.exe",
       "seconds": 161.3
     },
     {
-      "app": "explorer.exe",
-      "seconds": 71.4
+      "app": "WINWORD.EXE",
+      "seconds": 68.8
     },
     {
       "app": "Plain Craft Launcher 2.exe",
@@ -96,10 +100,6 @@
     {
       "app": "LenovoPcManager.exe",
       "seconds": 52.1
-    },
-    {
-      "app": "WINWORD.EXE",
-      "seconds": 48.3
     }
   ]
 }

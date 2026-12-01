@@ -7,3 +7,4 @@ __pycache__/
 Thumbs.db
 logs/
 scripts/run_silent.vbs
+scripts/*.task.xml.bak

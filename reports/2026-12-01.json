@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01 22:30:02",
+  "generated_at": "2026-12-01 23:02:47",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 3644.7,
+  "total_active_seconds": 3839.6,
   "categories": {
-    "oi_study": 2267.5,
+    "oi_study": 2396.4,
     "coding": 2.1,
-    "games": 248.0,
+    "games": 277.9,
     "video_entertainment": 0.0,
-    "other": 1127.1
+    "other": 1163.1
   },
   "game_sessions": [
     {
@@ -28,6 +28,12 @@
       "start": "18:18",
       "end": "18:21",
       "active_seconds": 149.7
+    },
+    {
+      "name": "Minecraft",
+      "start": "22:29",
+      "end": "22:33",
+      "active_seconds": 36.1
     }
   ],
   "top_domains": [
@@ -67,19 +73,19 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 2022.7
+      "seconds": 2181.5
     },
     {
       "app": "msedge.exe",
-      "seconds": 814.5
+      "seconds": 815.5
+    },
+    {
+      "app": "explorer.exe",
+      "seconds": 196.8
     },
     {
       "app": "java.exe",
       "seconds": 174.8
-    },
-    {
-      "app": "explorer.exe",
-      "seconds": 164.9
     },
     {
       "app": "Grok Bot.exe",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01 21:17:27",
+  "generated_at": "2026-12-01 21:30:06",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 978.9,
+  "total_active_seconds": 1697.4,
   "categories": {
-    "oi_study": 183.8,
+    "oi_study": 733.6,
     "coding": 0.0,
     "games": 239.8,
     "video_entertainment": 0.0,
-    "other": 555.3
+    "other": 724.1
   },
   "game_sessions": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "domain": "oilibaitian.cn",
-      "seconds": 147.7,
+      "seconds": 148.8,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -59,11 +59,19 @@
   "top_apps": [
     {
       "app": "msedge.exe",
-      "seconds": 697.8
+      "seconds": 698.9
+    },
+    {
+      "app": "DeepSeek Harness.exe",
+      "seconds": 553.7
     },
     {
       "app": "java.exe",
       "seconds": 174.8
+    },
+    {
+      "app": "Grok Bot.exe",
+      "seconds": 161.3
     },
     {
       "app": "Plain Craft Launcher 2.exe",

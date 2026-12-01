@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01 21:34:53",
+  "generated_at": "2026-12-01 21:45:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1962.3,
+  "total_active_seconds": 2542.2,
   "categories": {
-    "oi_study": 989.1,
+    "oi_study": 1491.7,
     "coding": 2.1,
     "games": 239.8,
     "video_entertainment": 0.0,
-    "other": 731.3
+    "other": 808.6
   },
   "game_sessions": [
     {
@@ -59,7 +59,7 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 809.2
+      "seconds": 1311.8
     },
     {
       "app": "msedge.exe",
@@ -76,6 +76,14 @@
     {
       "app": "Plain Craft Launcher 2.exe",
       "seconds": 65.0
+    },
+    {
+      "app": "Weixin.exe",
+      "seconds": 61.6
+    },
+    {
+      "app": "explorer.exe",
+      "seconds": 43.5
     }
   ]
 }

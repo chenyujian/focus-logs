@@ -1,8 +1,16 @@
-# Hidden launcher for the 15-min focus sync (replaces the deprecated VBScript wrapper).
-# - Launched by Task Scheduler as: powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File run_hidden.ps1
-# - Runs sync_focus_win.bat with a hidden console (no black window flashes while coding)
-# - WAITS for the batch to finish and propagates its exit code, so Task Scheduler's
-#   LastTaskResult reflects real failures instead of a fire-and-forget 0.
+# LEGACY / MANUAL-ONLY launcher for the 15-min focus sync.
+#
+# SUPERSEDED BY run_hidden.vbs. Do NOT point the scheduled task back at this file.
+# Task Scheduler launches the action with "run only when user is logged on", i.e. in
+# the interactive session, and this machine's default terminal is Windows Terminal,
+# which ignores "-WindowStyle Hidden". The task therefore flashed a visible terminal
+# window on the desktop for the whole 15-18 s sync, every 15 minutes. The current
+# action is:  wscript.exe //nologo scripts\run_hidden.vbs
+#
+# Kept only so the sync can be run by hand for debugging:
+#   powershell -NoProfile -ExecutionPolicy Bypass -File run_hidden.ps1
+# It runs sync_focus_win.bat with a hidden console, waits for it, and propagates its
+# exit code so failures are not silent.
 
 $ErrorActionPreference = 'Stop'
 $bat = Join-Path $PSScriptRoot 'sync_focus_win.bat'

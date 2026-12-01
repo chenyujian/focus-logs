@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01 16:45:38",
+  "generated_at": "2026-12-01 19:23:32",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,15 +8,28 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 662.5,
+  "total_active_seconds": 925.8,
   "categories": {
-    "oi_study": 175.7,
+    "oi_study": 183.8,
     "coding": 0.0,
-    "games": 0.0,
+    "games": 212.6,
     "video_entertainment": 0.0,
-    "other": 486.8
+    "other": 529.4
   },
-  "game_sessions": [],
+  "game_sessions": [
+    {
+      "name": "Plain Craft Launcher 2.exe",
+      "start": "18:17",
+      "end": "18:21",
+      "active_seconds": 62.9
+    },
+    {
+      "name": "Minecraft",
+      "start": "18:18",
+      "end": "18:21",
+      "active_seconds": 149.7
+    }
+  ],
   "top_domains": [
     {
       "domain": "www.msn.cn",
@@ -33,12 +46,28 @@
       "browsers": [
         "EDGE"
       ]
+    },
+    {
+      "domain": "newtab",
+      "seconds": 45.3,
+      "category": "other",
+      "browsers": [
+        "EDGE"
+      ]
     }
   ],
   "top_apps": [
     {
       "app": "msedge.exe",
-      "seconds": 658.5
+      "seconds": 677.8
+    },
+    {
+      "app": "java.exe",
+      "seconds": 149.7
+    },
+    {
+      "app": "Plain Craft Launcher 2.exe",
+      "seconds": 62.9
     }
   ]
 }

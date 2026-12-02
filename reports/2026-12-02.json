@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02 17:45:02",
+  "generated_at": "2026-12-02 18:00:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,10 +8,10 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 4785.1,
+  "total_active_seconds": 5325.9,
   "categories": {
-    "oi_study": 3206.2,
-    "coding": 1416.3,
+    "oi_study": 3395.7,
+    "coding": 1767.8,
     "games": 0.0,
     "video_entertainment": 0.0,
     "other": 162.5
@@ -20,7 +20,7 @@
   "top_domains": [
     {
       "domain": "oilibaitian.cn",
-      "seconds": 788.1,
+      "seconds": 915.8,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -54,19 +54,19 @@
   "top_apps": [
     {
       "app": "devcpp.exe",
-      "seconds": 1931.2
+      "seconds": 2273.4
     },
     {
       "app": "wemeetapp.exe",
-      "seconds": 1726.1
+      "seconds": 1749.8
     },
     {
       "app": "msedge.exe",
-      "seconds": 925.2
+      "seconds": 1052.9
     },
     {
       "app": "WindowsTerminal.exe",
-      "seconds": 121.3
+      "seconds": 168.5
     },
     {
       "app": "explorer.exe",

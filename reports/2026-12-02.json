@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02 16:45:03",
+  "generated_at": "2026-12-02 17:00:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,19 +8,27 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1431.0,
+  "total_active_seconds": 2253.7,
   "categories": {
-    "oi_study": 1340.5,
-    "coding": 11.3,
+    "oi_study": 1763.0,
+    "coding": 399.1,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 79.2
+    "other": 91.6
   },
   "game_sessions": [],
   "top_domains": [
     {
       "domain": "oilibaitian.cn",
-      "seconds": 348.0,
+      "seconds": 406.9,
+      "category": "oi_study",
+      "browsers": [
+        "EDGE"
+      ]
+    },
+    {
+      "domain": "www.luogu.com.cn",
+      "seconds": 44.2,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -30,15 +38,15 @@
   "top_apps": [
     {
       "app": "wemeetapp.exe",
-      "seconds": 745.6
-    },
-    {
-      "app": "msedge.exe",
-      "seconds": 350.1
+      "seconds": 1053.4
     },
     {
       "app": "devcpp.exe",
-      "seconds": 230.3
+      "seconds": 617.1
+    },
+    {
+      "app": "msedge.exe",
+      "seconds": 477.2
     }
   ]
 }

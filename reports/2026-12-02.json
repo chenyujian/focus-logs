@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02 21:45:02",
+  "generated_at": "2026-12-02 22:00:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,9 +8,9 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 6555.3,
+  "total_active_seconds": 7459.5,
   "categories": {
-    "oi_study": 4418.3,
+    "oi_study": 5322.4,
     "coding": 1767.8,
     "games": 39.3,
     "video_entertainment": 0.0,
@@ -81,7 +81,7 @@
     },
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 584.1
+      "seconds": 1488.2
     },
     {
       "app": "WindowsTerminal.exe",

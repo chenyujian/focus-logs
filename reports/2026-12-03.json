@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03 21:45:04",
+  "generated_at": "2026-12-03 22:00:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,19 +8,19 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1961.4,
+  "total_active_seconds": 2748.6,
   "categories": {
-    "oi_study": 656.6,
-    "coding": 1068.3,
+    "oi_study": 765.6,
+    "coding": 1737.4,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 236.6
+    "other": 245.7
   },
   "game_sessions": [],
   "top_domains": [
     {
       "domain": "oilibaitian.cn",
-      "seconds": 487.9,
+      "seconds": 596.9,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -38,15 +38,15 @@
   "top_apps": [
     {
       "app": "devcpp.exe",
-      "seconds": 1031.2
+      "seconds": 1393.7
     },
     {
       "app": "msedge.exe",
-      "seconds": 575.1
+      "seconds": 684.2
     },
     {
       "app": "WindowsTerminal.exe",
-      "seconds": 167.3
+      "seconds": 473.9
     },
     {
       "app": "ShellExperienceHost.exe",
@@ -54,15 +54,15 @@
     },
     {
       "app": "ApplicationFrameHost.exe",
-      "seconds": 44.2
-    },
-    {
-      "app": "explorer.exe",
-      "seconds": 39.8
+      "seconds": 48.0
     },
     {
       "app": "Weixin.exe",
-      "seconds": 36.7
+      "seconds": 40.9
+    },
+    {
+      "app": "explorer.exe",
+      "seconds": 40.8
     }
   ]
 }

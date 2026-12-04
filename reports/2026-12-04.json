@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04 18:00:05",
+  "generated_at": "2026-12-04 19:16:51",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 181.8,
+  "total_active_seconds": 186.3,
   "categories": {
     "oi_study": 3.3,
     "coding": 1.1,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 177.4
+    "other": 181.9
   },
   "game_sessions": [],
   "top_domains": [],

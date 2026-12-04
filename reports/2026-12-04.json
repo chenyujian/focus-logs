@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04 21:45:04",
+  "generated_at": "2026-12-04 22:00:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,19 +8,19 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 919.0,
+  "total_active_seconds": 1739.5,
   "categories": {
-    "oi_study": 351.6,
-    "coding": 313.9,
+    "oi_study": 941.1,
+    "coding": 504.1,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 253.5
+    "other": 294.2
   },
   "game_sessions": [],
   "top_domains": [
     {
       "domain": "oilibaitian.cn",
-      "seconds": 284.9,
+      "seconds": 446.3,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -28,7 +28,7 @@
     },
     {
       "domain": "www.luogu.com.cn",
-      "seconds": 53.4,
+      "seconds": 136.2,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -38,11 +38,15 @@
   "top_apps": [
     {
       "app": "msedge.exe",
-      "seconds": 341.1
+      "seconds": 582.5
     },
     {
       "app": "devcpp.exe",
-      "seconds": 324.4
+      "seconds": 514.6
+    },
+    {
+      "app": "DeepSeek Harness.exe",
+      "seconds": 300.4
     },
     {
       "app": "Grok Bot.exe",
@@ -50,7 +54,11 @@
     },
     {
       "app": "Weixin.exe",
-      "seconds": 67.7
+      "seconds": 102.1
+    },
+    {
+      "app": "wemeetapp.exe",
+      "seconds": 47.8
     }
   ]
 }

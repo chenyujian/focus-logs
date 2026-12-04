@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04 22:15:03",
+  "generated_at": "2026-12-04 22:30:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 2628.1,
+  "total_active_seconds": 3461.4,
   "categories": {
-    "oi_study": 1798.7,
+    "oi_study": 2459.1,
     "coding": 513.5,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 315.9
+    "other": 488.7
   },
   "game_sessions": [],
   "top_domains": [
@@ -38,7 +38,7 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 1157.9
+      "seconds": 1818.4
     },
     {
       "app": "msedge.exe",
@@ -47,6 +47,10 @@
     {
       "app": "devcpp.exe",
       "seconds": 523.9
+    },
+    {
+      "app": "explorer.exe",
+      "seconds": 206.0
     },
     {
       "app": "Grok Bot.exe",
@@ -59,10 +63,6 @@
     {
       "app": "wemeetapp.exe",
       "seconds": 47.8
-    },
-    {
-      "app": "explorer.exe",
-      "seconds": 33.2
     }
   ]
 }

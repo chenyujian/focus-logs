@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04 19:16:51",
+  "generated_at": "2026-12-04 21:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,20 +8,49 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 186.3,
+  "total_active_seconds": 919.0,
   "categories": {
-    "oi_study": 3.3,
-    "coding": 1.1,
+    "oi_study": 351.6,
+    "coding": 313.9,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 181.9
+    "other": 253.5
   },
   "game_sessions": [],
-  "top_domains": [],
+  "top_domains": [
+    {
+      "domain": "oilibaitian.cn",
+      "seconds": 284.9,
+      "category": "oi_study",
+      "browsers": [
+        "EDGE"
+      ]
+    },
+    {
+      "domain": "www.luogu.com.cn",
+      "seconds": 53.4,
+      "category": "oi_study",
+      "browsers": [
+        "EDGE"
+      ]
+    }
+  ],
   "top_apps": [
     {
+      "app": "msedge.exe",
+      "seconds": 341.1
+    },
+    {
+      "app": "devcpp.exe",
+      "seconds": 324.4
+    },
+    {
       "app": "Grok Bot.exe",
-      "seconds": 139.2
+      "seconds": 170.2
+    },
+    {
+      "app": "Weixin.exe",
+      "seconds": 67.7
     }
   ]
 }

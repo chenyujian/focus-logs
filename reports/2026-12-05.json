@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 22:00:03",
+  "generated_at": "2026-12-05 22:15:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 24387.9,
+  "total_active_seconds": 25062.5,
   "categories": {
-    "oi_study": 15148.1,
-    "coding": 4287.2,
+    "oi_study": 15745.5,
+    "coding": 4302.7,
     "games": 1917.1,
     "video_entertainment": 0.0,
-    "other": 3035.5
+    "other": 3097.2
   },
   "game_sessions": [
     {
@@ -33,7 +33,7 @@
   "top_domains": [
     {
       "domain": "atcoder.jp",
-      "seconds": 1384.3,
+      "seconds": 1385.3,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -139,15 +139,15 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 9599.3
+      "seconds": 10195.6
     },
     {
       "app": "msedge.exe",
-      "seconds": 4267.4
+      "seconds": 4268.5
     },
     {
       "app": "devcpp.exe",
-      "seconds": 4103.9
+      "seconds": 4105.9
     },
     {
       "app": "javaw.exe",
@@ -159,7 +159,7 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 539.6
+      "seconds": 540.7
     },
     {
       "app": "Razer Central.exe",
@@ -174,16 +174,16 @@
       "seconds": 318.2
     },
     {
-      "app": "Weixin.exe",
-      "seconds": 206.2
+      "app": "RazerInstaller.exe",
+      "seconds": 232.4
     },
     {
-      "app": "RazerInstaller.exe",
-      "seconds": 196.4
+      "app": "Weixin.exe",
+      "seconds": 224.7
     },
     {
       "app": "SpeedBall.exe",
-      "seconds": 159.9
+      "seconds": 162.0
     },
     {
       "app": "Notepad.exe",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 21:30:03",
+  "generated_at": "2026-12-05 21:45:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 22858.5,
+  "total_active_seconds": 23673.7,
   "categories": {
-    "oi_study": 14629.7,
-    "coding": 3945.3,
+    "oi_study": 14867.6,
+    "coding": 4160.8,
     "games": 1917.1,
     "video_entertainment": 0.0,
-    "other": 2366.3
+    "other": 2728.2
   },
   "game_sessions": [
     {
@@ -33,7 +33,7 @@
   "top_domains": [
     {
       "domain": "atcoder.jp",
-      "seconds": 963.1,
+      "seconds": 1202.0,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -65,7 +65,7 @@
     },
     {
       "domain": "newtab",
-      "seconds": 155.2,
+      "seconds": 156.2,
       "category": "other",
       "browsers": [
         "EDGE"
@@ -135,11 +135,11 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 3797.7
+      "seconds": 4036.6
     },
     {
       "app": "devcpp.exe",
-      "seconds": 3765.1
+      "seconds": 3978.5
     },
     {
       "app": "javaw.exe",
@@ -151,11 +151,15 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 408.1
+      "seconds": 409.1
     },
     {
       "app": "WindowsTerminal.exe",
-      "seconds": 379.8
+      "seconds": 381.9
+    },
+    {
+      "app": "Razer Central.exe",
+      "seconds": 376.4
     },
     {
       "app": "GameViewer.exe",
@@ -167,7 +171,7 @@
     },
     {
       "app": "Weixin.exe",
-      "seconds": 181.4
+      "seconds": 182.4
     },
     {
       "app": "SpeedBall.exe",
@@ -184,10 +188,6 @@
     {
       "app": "LenovoPcManager.exe",
       "seconds": 97.7
-    },
-    {
-      "app": "QuickAssist.exe",
-      "seconds": 62.0
     }
   ]
 }

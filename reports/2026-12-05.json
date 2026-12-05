@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 14:30:03",
+  "generated_at": "2026-12-05 14:45:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,9 +8,9 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 9710.5,
+  "total_active_seconds": 10594.1,
   "categories": {
-    "oi_study": 7377.9,
+    "oi_study": 8261.6,
     "coding": 1768.0,
     "games": 0.0,
     "video_entertainment": 0.0,
@@ -36,7 +36,7 @@
     },
     {
       "domain": "haoba.vip",
-      "seconds": 356.5,
+      "seconds": 359.6,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -62,11 +62,11 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 4459.6
+      "seconds": 5290.6
     },
     {
       "app": "msedge.exe",
-      "seconds": 2022.4
+      "seconds": 2025.5
     },
     {
       "app": "devcpp.exe",
@@ -74,7 +74,7 @@
     },
     {
       "app": "wemeetapp.exe",
-      "seconds": 762.0
+      "seconds": 811.7
     },
     {
       "app": "explorer.exe",

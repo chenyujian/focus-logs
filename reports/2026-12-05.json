@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 19:47:48",
+  "generated_at": "2026-12-05 20:00:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 17373.7,
+  "total_active_seconds": 18013.7,
   "categories": {
-    "oi_study": 12041.2,
+    "oi_study": 12285.8,
     "coding": 1788.7,
-    "games": 1880.9,
+    "games": 1917.1,
     "video_entertainment": 0.0,
-    "other": 1662.9
+    "other": 2022.0
   },
   "game_sessions": [
     {
@@ -22,6 +22,12 @@
       "start": "18:40",
       "end": "19:14",
       "active_seconds": 1852.0
+    },
+    {
+      "name": "DeepSeek Harness.exe",
+      "start": "19:49",
+      "end": "19:49",
+      "active_seconds": 36.2
     }
   ],
   "top_domains": [
@@ -43,8 +49,16 @@
     },
     {
       "domain": "haoba.vip",
-      "seconds": 588.4,
+      "seconds": 591.5,
       "category": "oi_study",
+      "browsers": [
+        "EDGE"
+      ]
+    },
+    {
+      "domain": "newtab",
+      "seconds": 155.2,
+      "category": "other",
       "browsers": [
         "EDGE"
       ]
@@ -52,14 +66,6 @@
     {
       "domain": "url94.ctfile.com",
       "seconds": 148.6,
-      "category": "other",
-      "browsers": [
-        "EDGE"
-      ]
-    },
-    {
-      "domain": "newtab",
-      "seconds": 135.5,
       "category": "other",
       "browsers": [
         "EDGE"
@@ -109,11 +115,11 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 7843.5
+      "seconds": 8096.3
     },
     {
       "app": "msedge.exe",
-      "seconds": 2748.6
+      "seconds": 2796.4
     },
     {
       "app": "devcpp.exe",
@@ -129,7 +135,11 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 343.1
+      "seconds": 381.2
+    },
+    {
+      "app": "GameViewer.exe",
+      "seconds": 318.2
     },
     {
       "app": "Weixin.exe",
@@ -137,7 +147,7 @@
     },
     {
       "app": "SpeedBall.exe",
-      "seconds": 154.6
+      "seconds": 157.3
     },
     {
       "app": "Notepad.exe",

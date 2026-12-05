@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 19:00:02",
+  "generated_at": "2026-12-05 19:15:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,20 +8,20 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 16413.6,
+  "total_active_seconds": 17308.3,
   "categories": {
     "oi_study": 12041.2,
     "coding": 1788.7,
-    "games": 996.6,
+    "games": 1880.9,
     "video_entertainment": 0.0,
-    "other": 1587.2
+    "other": 1597.5
   },
   "game_sessions": [
     {
       "name": "Minecraft",
       "start": "18:40",
-      "end": "18:59",
-      "active_seconds": 967.6
+      "end": "19:14",
+      "active_seconds": 1852.0
     }
   ],
   "top_domains": [
@@ -120,16 +120,16 @@
       "seconds": 1952.8
     },
     {
+      "app": "javaw.exe",
+      "seconds": 1852.0
+    },
+    {
       "app": "wemeetapp.exe",
       "seconds": 1817.8
     },
     {
-      "app": "javaw.exe",
-      "seconds": 967.6
-    },
-    {
       "app": "explorer.exe",
-      "seconds": 267.4
+      "seconds": 277.7
     },
     {
       "app": "Weixin.exe",

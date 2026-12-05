@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 22:30:03",
+  "generated_at": "2026-12-05 23:49:35",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,9 +8,9 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 25952.3,
+  "total_active_seconds": 26646.0,
   "categories": {
-    "oi_study": 16635.3,
+    "oi_study": 17329.0,
     "coding": 4302.7,
     "games": 1917.1,
     "video_entertainment": 0.0,
@@ -33,7 +33,7 @@
   "top_domains": [
     {
       "domain": "atcoder.jp",
-      "seconds": 1392.5,
+      "seconds": 1450.4,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -139,11 +139,11 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 11078.1
+      "seconds": 11714.0
     },
     {
       "app": "msedge.exe",
-      "seconds": 4275.7
+      "seconds": 4333.6
     },
     {
       "app": "devcpp.exe",

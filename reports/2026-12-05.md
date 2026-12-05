@@ -1,18 +1,18 @@
 # 每日电脑使用时间账本（2026-12-05）
 
-- **统计更新时间**：2026-12-05 21:00:03
-- **有效在机总时长**：**5小时54分**（已剔除离开挂机时间）
+- **统计更新时间**：2026-12-05 21:15:03
+- **有效在机总时长**：**6小时8分**（已剔除离开挂机时间）
 - **数据源状态**：窗口监控 1 个 · AFK 1 个 · Chrome 扩展 2 个 · Edge 扩展 0 个
 
 ## 一、四大分类时长汇总
 
 | 分类 | 有效时长 | 占比 |
 |---|---:|---:|
-| 💻 OI 刷题与网课 | 3小时58分 | 67.3% |
-| ⌨️ 编程与开发工具 | 46分钟 | 13.0% |
-| 🎮 游戏进程与游戏网页 | 32分钟 | 9.0% |
+| 💻 OI 刷题与网课 | 4小时 | 65.2% |
+| ⌨️ 编程与开发工具 | 58分钟 | 15.7% |
+| 🎮 游戏进程与游戏网页 | 32分钟 | 8.7% |
 | 📺 视频与泛娱乐网页 | 0秒 | 0.0% |
-| 📁 其他应用与网页 | 38分钟 | 10.7% |
+| 📁 其他应用与网页 | 38分钟 | 10.5% |
 
 ## 二、🎮 游戏启动与运行时段
 
@@ -26,8 +26,8 @@
 | 域名 | 浏览器 | 归类 | 有效停留 |
 |---|---|---|---:|
 | `oilibaitian.cn` | EDGE | OI/网课 | 13分钟 |
+| `atcoder.jp` | EDGE | OI/网课 | 12分钟 |
 | `www.oilibaitian.cn` | EDGE | OI/网课 | 11分钟 |
-| `atcoder.jp` | EDGE | OI/网课 | 11分钟 |
 | `haoba.vip` | EDGE | OI/网课 | 10分钟 |
 | `newtab` | EDGE | 其他 | 3分钟 |
 | `url94.ctfile.com` | EDGE | 其他 | 2分钟 |
@@ -42,17 +42,17 @@
 | 应用进程 | 有效时长 |
 |---|---:|
 | `DeepSeek Harness.exe` | 2小时38分 |
-| `msedge.exe` | 57分钟 |
-| `devcpp.exe` | 48分钟 |
+| `msedge.exe` | 59分钟 |
+| `devcpp.exe` | 55分钟 |
 | `javaw.exe` | 31分钟 |
 | `wemeetapp.exe` | 30分钟 |
 | `explorer.exe` | 7分钟 |
+| `WindowsTerminal.exe` | 6分钟 |
 | `GameViewer.exe` | 5分钟 |
-| `Weixin.exe` | 3分钟 |
 | `RazerInstaller.exe` | 3分钟 |
+| `Weixin.exe` | 3分钟 |
 | `SpeedBall.exe` | 3分钟 |
 | `Notepad.exe` | 2分钟 |
 | `SystemSettings.exe` | 2分钟 |
 | `LenovoPcManager.exe` | 2分钟 |
 | `QuickAssist.exe` | 1分钟 |
-| `WindowsTerminal.exe` | 1分钟 |

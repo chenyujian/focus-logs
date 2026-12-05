@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 15:45:03",
+  "generated_at": "2026-12-05 16:00:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 14051.6,
+  "total_active_seconds": 14839.3,
   "categories": {
-    "oi_study": 11216.1,
-    "coding": 1770.1,
+    "oi_study": 11833.3,
+    "coding": 1786.6,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 1065.4
+    "other": 1219.3
   },
   "game_sessions": [],
   "top_domains": [
@@ -36,7 +36,7 @@
     },
     {
       "domain": "haoba.vip",
-      "seconds": 575.0,
+      "seconds": 585.3,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "domain": "www.airobotnews.com",
+      "domain": "cn.bing.com",
       "seconds": 51.7,
       "category": "other",
       "browsers": [
@@ -83,8 +83,8 @@
       ]
     },
     {
-      "domain": "cn.bing.com",
-      "seconds": 43.4,
+      "domain": "www.airobotnews.com",
+      "seconds": 51.7,
       "category": "other",
       "browsers": [
         "EDGE"
@@ -94,31 +94,35 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 7133.1
+      "seconds": 7638.8
     },
     {
       "app": "msedge.exe",
-      "seconds": 2522.1
+      "seconds": 2540.7
     },
     {
       "app": "devcpp.exe",
-      "seconds": 1949.7
+      "seconds": 1952.8
     },
     {
       "app": "wemeetapp.exe",
-      "seconds": 1710.3
-    },
-    {
-      "app": "Weixin.exe",
-      "seconds": 173.1
+      "seconds": 1811.6
     },
     {
       "app": "explorer.exe",
-      "seconds": 171.0
+      "seconds": 203.1
+    },
+    {
+      "app": "Weixin.exe",
+      "seconds": 176.2
+    },
+    {
+      "app": "Notepad.exe",
+      "seconds": 115.3
     },
     {
       "app": "LenovoPcManager.exe",
-      "seconds": 90.9
+      "seconds": 93.7
     },
     {
       "app": "SystemSettings.exe",
@@ -130,7 +134,7 @@
     },
     {
       "app": "SpeedBall.exe",
-      "seconds": 44.8
+      "seconds": 50.1
     },
     {
       "app": "WindowsTerminal.exe",

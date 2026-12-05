@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 18:45:03",
+  "generated_at": "2026-12-05 19:00:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,20 +8,20 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 15516.2,
+  "total_active_seconds": 16413.6,
   "categories": {
     "oi_study": 12041.2,
     "coding": 1788.7,
-    "games": 156.8,
+    "games": 996.6,
     "video_entertainment": 0.0,
-    "other": 1529.6
+    "other": 1587.2
   },
   "game_sessions": [
     {
       "name": "Minecraft",
       "start": "18:40",
-      "end": "18:44",
-      "active_seconds": 127.8
+      "end": "18:59",
+      "active_seconds": 967.6
     }
   ],
   "top_domains": [
@@ -51,7 +51,15 @@
     },
     {
       "domain": "url94.ctfile.com",
-      "seconds": 147.6,
+      "seconds": 148.6,
+      "category": "other",
+      "browsers": [
+        "EDGE"
+      ]
+    },
+    {
+      "domain": "newtab",
+      "seconds": 135.5,
       "category": "other",
       "browsers": [
         "EDGE"
@@ -61,14 +69,6 @@
       "domain": "www.luogu.com.cn",
       "seconds": 130.4,
       "category": "oi_study",
-      "browsers": [
-        "EDGE"
-      ]
-    },
-    {
-      "domain": "newtab",
-      "seconds": 119.5,
-      "category": "other",
       "browsers": [
         "EDGE"
       ]
@@ -113,7 +113,7 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 2731.5
+      "seconds": 2748.6
     },
     {
       "app": "devcpp.exe",
@@ -124,8 +124,12 @@
       "seconds": 1817.8
     },
     {
+      "app": "javaw.exe",
+      "seconds": 967.6
+    },
+    {
       "app": "explorer.exe",
-      "seconds": 232.0
+      "seconds": 267.4
     },
     {
       "app": "Weixin.exe",
@@ -134,10 +138,6 @@
     {
       "app": "SpeedBall.exe",
       "seconds": 154.6
-    },
-    {
-      "app": "javaw.exe",
-      "seconds": 127.9
     },
     {
       "app": "Notepad.exe",
@@ -149,7 +149,7 @@
     },
     {
       "app": "SystemSettings.exe",
-      "seconds": 80.3
+      "seconds": 85.5
     },
     {
       "app": "QuickAssist.exe",

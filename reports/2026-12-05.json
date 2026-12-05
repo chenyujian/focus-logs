@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 11:15:04",
+  "generated_at": "2026-12-05 11:47:29",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 4916.5,
+  "total_active_seconds": 5420.1,
   "categories": {
-    "oi_study": 3196.8,
+    "oi_study": 3601.3,
     "coding": 1572.4,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 147.3
+    "other": 246.4
   },
   "game_sessions": [],
   "top_domains": [
@@ -28,7 +28,7 @@
     },
     {
       "domain": "www.oilibaitian.cn",
-      "seconds": 655.7,
+      "seconds": 683.9,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -53,20 +53,24 @@
   ],
   "top_apps": [
     {
+      "app": "DeepSeek Harness.exe",
+      "seconds": 1829.7
+    },
+    {
       "app": "devcpp.exe",
       "seconds": 1753.3
     },
     {
       "app": "msedge.exe",
-      "seconds": 1596.4
+      "seconds": 1611.7
     },
     {
-      "app": "DeepSeek Harness.exe",
-      "seconds": 1433.3
+      "app": "SystemSettings.exe",
+      "seconds": 80.3
     },
     {
       "app": "explorer.exe",
-      "seconds": 57.8
+      "seconds": 59.9
     },
     {
       "app": "WindowsTerminal.exe",

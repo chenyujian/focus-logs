@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 21:15:03",
+  "generated_at": "2026-12-05 21:30:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 22061.9,
+  "total_active_seconds": 22858.5,
   "categories": {
-    "oi_study": 14379.2,
-    "coding": 3457.3,
+    "oi_study": 14629.7,
+    "coding": 3945.3,
     "games": 1917.1,
     "video_entertainment": 0.0,
-    "other": 2308.3
+    "other": 2366.3
   },
   "game_sessions": [
     {
@@ -32,16 +32,16 @@
   ],
   "top_domains": [
     {
-      "domain": "oilibaitian.cn",
-      "seconds": 769.0,
+      "domain": "atcoder.jp",
+      "seconds": 963.1,
       "category": "oi_study",
       "browsers": [
         "EDGE"
       ]
     },
     {
-      "domain": "atcoder.jp",
-      "seconds": 713.6,
+      "domain": "oilibaitian.cn",
+      "seconds": 769.0,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -118,6 +118,14 @@
       "browsers": [
         "EDGE"
       ]
+    },
+    {
+      "domain": "open.weixin.qq.com",
+      "seconds": 32.1,
+      "category": "other",
+      "browsers": [
+        "EDGE"
+      ]
     }
   ],
   "top_apps": [
@@ -127,11 +135,11 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 3515.0
+      "seconds": 3797.7
     },
     {
       "app": "devcpp.exe",
-      "seconds": 3305.2
+      "seconds": 3765.1
     },
     {
       "app": "javaw.exe",
@@ -143,11 +151,11 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 407.1
+      "seconds": 408.1
     },
     {
       "app": "WindowsTerminal.exe",
-      "seconds": 351.7
+      "seconds": 379.8
     },
     {
       "app": "GameViewer.exe",

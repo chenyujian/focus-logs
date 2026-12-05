@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 14:15:03",
+  "generated_at": "2026-12-05 14:30:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 8878.6,
+  "total_active_seconds": 9710.5,
   "categories": {
-    "oi_study": 6643.3,
-    "coding": 1767.0,
+    "oi_study": 7377.9,
+    "coding": 1768.0,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 468.3
+    "other": 564.5
   },
   "game_sessions": [],
   "top_domains": [
@@ -62,7 +62,7 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 3876.0
+      "seconds": 4459.6
     },
     {
       "app": "msedge.exe",
@@ -70,15 +70,15 @@
     },
     {
       "app": "devcpp.exe",
-      "seconds": 1946.6
+      "seconds": 1947.6
     },
     {
       "app": "wemeetapp.exe",
-      "seconds": 611.1
+      "seconds": 762.0
     },
     {
       "app": "explorer.exe",
-      "seconds": 106.6
+      "seconds": 108.7
     },
     {
       "app": "LenovoPcManager.exe",
@@ -87,6 +87,10 @@
     {
       "app": "SystemSettings.exe",
       "seconds": 80.3
+    },
+    {
+      "app": "QuickAssist.exe",
+      "seconds": 62.0
     },
     {
       "app": "Weixin.exe",

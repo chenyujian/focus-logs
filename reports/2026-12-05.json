@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 11:47:29",
+  "generated_at": "2026-12-05 13:00:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 5420.1,
+  "total_active_seconds": 5432.1,
   "categories": {
-    "oi_study": 3601.3,
+    "oi_study": 3604.4,
     "coding": 1572.4,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 246.4
+    "other": 255.3
   },
   "game_sessions": [],
   "top_domains": [
@@ -54,7 +54,7 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 1829.7
+      "seconds": 1832.8
     },
     {
       "app": "devcpp.exe",
@@ -70,7 +70,7 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 59.9
+      "seconds": 67.1
     },
     {
       "app": "WindowsTerminal.exe",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 16:00:03",
+  "generated_at": "2026-12-05 17:14:53",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 14839.3,
+  "total_active_seconds": 15057.9,
   "categories": {
-    "oi_study": 11833.3,
-    "coding": 1786.6,
+    "oi_study": 12029.8,
+    "coding": 1788.7,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 1219.3
+    "other": 1239.4
   },
   "game_sessions": [],
   "top_domains": [
@@ -36,7 +36,7 @@
     },
     {
       "domain": "haoba.vip",
-      "seconds": 585.3,
+      "seconds": 588.4,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -94,11 +94,11 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 7638.8
+      "seconds": 7826.0
     },
     {
       "app": "msedge.exe",
-      "seconds": 2540.7
+      "seconds": 2543.8
     },
     {
       "app": "devcpp.exe",
@@ -106,23 +106,23 @@
     },
     {
       "app": "wemeetapp.exe",
-      "seconds": 1811.6
+      "seconds": 1817.8
     },
     {
       "app": "explorer.exe",
-      "seconds": 203.1
+      "seconds": 217.5
     },
     {
       "app": "Weixin.exe",
-      "seconds": 176.2
+      "seconds": 177.3
     },
     {
       "app": "Notepad.exe",
-      "seconds": 115.3
+      "seconds": 118.5
     },
     {
       "app": "LenovoPcManager.exe",
-      "seconds": 93.7
+      "seconds": 95.1
     },
     {
       "app": "SystemSettings.exe",

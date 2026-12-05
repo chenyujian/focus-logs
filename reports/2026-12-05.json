@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 20:30:02",
+  "generated_at": "2026-12-05 20:45:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 19638.9,
+  "total_active_seconds": 20448.4,
   "categories": {
-    "oi_study": 13614.5,
-    "coding": 2019.5,
+    "oi_study": 14046.0,
+    "coding": 2391.1,
     "games": 1917.1,
     "video_entertainment": 0.0,
-    "other": 2087.8
+    "other": 2094.2
   },
   "game_sessions": [
     {
@@ -48,16 +48,16 @@
       ]
     },
     {
-      "domain": "haoba.vip",
-      "seconds": 591.5,
+      "domain": "atcoder.jp",
+      "seconds": 625.7,
       "category": "oi_study",
       "browsers": [
         "EDGE"
       ]
     },
     {
-      "domain": "atcoder.jp",
-      "seconds": 445.8,
+      "domain": "haoba.vip",
+      "seconds": 591.5,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -123,15 +123,15 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 9004.1
+      "seconds": 9255.6
     },
     {
       "app": "msedge.exe",
-      "seconds": 3258.5
+      "seconds": 3427.1
     },
     {
       "app": "devcpp.exe",
-      "seconds": 2179.5
+      "seconds": 2551.1
     },
     {
       "app": "javaw.exe",

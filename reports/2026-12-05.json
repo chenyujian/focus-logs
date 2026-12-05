@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 18:36:35",
+  "generated_at": "2026-12-05 18:45:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,15 +8,22 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 15057.9,
+  "total_active_seconds": 15516.2,
   "categories": {
-    "oi_study": 12029.8,
+    "oi_study": 12041.2,
     "coding": 1788.7,
-    "games": 0.0,
+    "games": 156.8,
     "video_entertainment": 0.0,
-    "other": 1239.4
+    "other": 1529.6
   },
-  "game_sessions": [],
+  "game_sessions": [
+    {
+      "name": "Minecraft",
+      "start": "18:40",
+      "end": "18:44",
+      "active_seconds": 127.8
+    }
+  ],
   "top_domains": [
     {
       "domain": "oilibaitian.cn",
@@ -43,6 +50,14 @@
       ]
     },
     {
+      "domain": "url94.ctfile.com",
+      "seconds": 147.6,
+      "category": "other",
+      "browsers": [
+        "EDGE"
+      ]
+    },
+    {
       "domain": "www.luogu.com.cn",
       "seconds": 130.4,
       "category": "oi_study",
@@ -52,7 +67,7 @@
     },
     {
       "domain": "newtab",
-      "seconds": 103.1,
+      "seconds": 119.5,
       "category": "other",
       "browsers": [
         "EDGE"
@@ -76,7 +91,7 @@
     },
     {
       "domain": "cn.bing.com",
-      "seconds": 51.7,
+      "seconds": 59.0,
       "category": "other",
       "browsers": [
         "EDGE"
@@ -94,11 +109,11 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 7826.0
+      "seconds": 7843.5
     },
     {
       "app": "msedge.exe",
-      "seconds": 2543.8
+      "seconds": 2731.5
     },
     {
       "app": "devcpp.exe",
@@ -110,11 +125,19 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 217.5
+      "seconds": 232.0
     },
     {
       "app": "Weixin.exe",
       "seconds": 177.3
+    },
+    {
+      "app": "SpeedBall.exe",
+      "seconds": 154.6
+    },
+    {
+      "app": "javaw.exe",
+      "seconds": 127.9
     },
     {
       "app": "Notepad.exe",
@@ -131,10 +154,6 @@
     {
       "app": "QuickAssist.exe",
       "seconds": 62.0
-    },
-    {
-      "app": "SpeedBall.exe",
-      "seconds": 50.1
     },
     {
       "app": "WindowsTerminal.exe",

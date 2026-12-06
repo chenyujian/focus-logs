@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 20:30:02",
+  "generated_at": "2026-12-06 20:45:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,19 +8,19 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 5838.6,
+  "total_active_seconds": 6718.7,
   "categories": {
-    "oi_study": 1349.5,
-    "coding": 1056.9,
+    "oi_study": 1770.3,
+    "coding": 1074.3,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 3432.2
+    "other": 3874.0
   },
   "game_sessions": [],
   "top_domains": [
     {
       "domain": "atcoder.jp",
-      "seconds": 117.3,
+      "seconds": 257.3,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -38,15 +38,15 @@
   "top_apps": [
     {
       "app": "explorer.exe",
-      "seconds": 1321.1
+      "seconds": 1511.0
+    },
+    {
+      "app": "DeepSeek Harness.exe",
+      "seconds": 926.9
     },
     {
       "app": "Antigravity.exe",
       "seconds": 707.6
-    },
-    {
-      "app": "DeepSeek Harness.exe",
-      "seconds": 646.0
     },
     {
       "app": "GameViewer.exe",
@@ -54,15 +54,19 @@
     },
     {
       "app": "devcpp.exe",
-      "seconds": 545.3
+      "seconds": 548.4
+    },
+    {
+      "app": "msedge.exe",
+      "seconds": 394.6
     },
     {
       "app": "Grok Bot.exe",
       "seconds": 317.3
     },
     {
-      "app": "msedge.exe",
-      "seconds": 254.7
+      "app": "Gemini.exe",
+      "seconds": 313.4
     },
     {
       "app": "WindowsTerminal.exe",
@@ -78,11 +82,7 @@
     },
     {
       "app": "obs64.exe",
-      "seconds": 189.0
-    },
-    {
-      "app": "Gemini.exe",
-      "seconds": 117.6
+      "seconds": 200.2
     },
     {
       "app": "ShellExperienceHost.exe",

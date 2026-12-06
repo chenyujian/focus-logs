@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 17:45:02",
+  "generated_at": "2026-12-06 18:00:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,24 +8,24 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 2020.2,
+  "total_active_seconds": 2280.9,
   "categories": {
     "oi_study": 0.0,
-    "coding": 29.5,
+    "coding": 31.6,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 1990.7
+    "other": 2249.3
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "explorer.exe",
-      "seconds": 983.0
+      "seconds": 1044.8
     },
     {
       "app": "GameViewer.exe",
-      "seconds": 307.5
+      "seconds": 490.0
     },
     {
       "app": "SystemSettings.exe",
@@ -37,11 +37,15 @@
     },
     {
       "app": "LockApp.exe",
-      "seconds": 113.6
+      "seconds": 123.7
     },
     {
       "app": "msedge.exe",
       "seconds": 111.9
+    },
+    {
+      "app": "WindowsTerminal.exe",
+      "seconds": 31.6
     }
   ]
 }

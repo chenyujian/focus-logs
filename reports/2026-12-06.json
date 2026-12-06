@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 20:00:02",
+  "generated_at": "2026-12-06 20:15:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 4182.2,
+  "total_active_seconds": 5024.3,
   "categories": {
-    "oi_study": 834.1,
-    "coding": 162.4,
+    "oi_study": 951.3,
+    "coding": 732.0,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 3185.7
+    "other": 3341.0
   },
   "game_sessions": [],
   "top_domains": [
@@ -25,28 +25,40 @@
       "browsers": [
         "CHROME"
       ]
+    },
+    {
+      "domain": "atcoder.jp",
+      "seconds": 45.9,
+      "category": "oi_study",
+      "browsers": [
+        "EDGE"
+      ]
     }
   ],
   "top_apps": [
     {
       "app": "explorer.exe",
-      "seconds": 1245.4
+      "seconds": 1316.0
     },
     {
       "app": "Antigravity.exe",
-      "seconds": 661.7
+      "seconds": 707.6
     },
     {
       "app": "GameViewer.exe",
       "seconds": 583.9
     },
     {
-      "app": "Grok Bot.exe",
-      "seconds": 317.3
+      "app": "devcpp.exe",
+      "seconds": 375.7
     },
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 248.0
+      "seconds": 319.3
+    },
+    {
+      "app": "Grok Bot.exe",
+      "seconds": 317.3
     },
     {
       "app": "SystemSettings.exe",
@@ -58,31 +70,31 @@
     },
     {
       "app": "obs64.exe",
-      "seconds": 171.7
+      "seconds": 189.0
     },
     {
       "app": "msedge.exe",
-      "seconds": 125.1
+      "seconds": 183.3
+    },
+    {
+      "app": "ShellExperienceHost.exe",
+      "seconds": 97.0
+    },
+    {
+      "app": "WindowsTerminal.exe",
+      "seconds": 95.9
     },
     {
       "app": "chrome.exe",
       "seconds": 94.2
     },
     {
+      "app": "clash-verge.exe",
+      "seconds": 75.6
+    },
+    {
       "app": "SearchHost.exe",
       "seconds": 47.2
-    },
-    {
-      "app": "WindowsTerminal.exe",
-      "seconds": 44.8
-    },
-    {
-      "app": "OBS-Studio-33.0.3-Windows-x64-Installer.exe",
-      "seconds": 42.0
-    },
-    {
-      "app": "wemeetapp.exe",
-      "seconds": 37.7
     }
   ]
 }

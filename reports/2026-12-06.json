@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 17:30:02",
+  "generated_at": "2026-12-06 17:45:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,20 +8,24 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1788.3,
+  "total_active_seconds": 2020.2,
   "categories": {
     "oi_study": 0.0,
-    "coding": 2.0,
+    "coding": 29.5,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 1786.3
+    "other": 1990.7
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "explorer.exe",
-      "seconds": 975.8
+      "seconds": 983.0
+    },
+    {
+      "app": "GameViewer.exe",
+      "seconds": 307.5
     },
     {
       "app": "SystemSettings.exe",
@@ -38,10 +42,6 @@
     {
       "app": "msedge.exe",
       "seconds": 111.9
-    },
-    {
-      "app": "GameViewer.exe",
-      "seconds": 110.2
     }
   ]
 }

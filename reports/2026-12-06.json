@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 19:45:02",
+  "generated_at": "2026-12-06 20:00:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 3612.4,
+  "total_active_seconds": 4182.2,
   "categories": {
-    "oi_study": 586.1,
-    "coding": 148.0,
+    "oi_study": 834.1,
+    "coding": 162.4,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 2878.3
+    "other": 3185.7
   },
   "game_sessions": [],
   "top_domains": [
@@ -30,7 +30,7 @@
   "top_apps": [
     {
       "app": "explorer.exe",
-      "seconds": 1194.2
+      "seconds": 1245.4
     },
     {
       "app": "Antigravity.exe",
@@ -38,7 +38,15 @@
     },
     {
       "app": "GameViewer.exe",
-      "seconds": 490.0
+      "seconds": 583.9
+    },
+    {
+      "app": "Grok Bot.exe",
+      "seconds": 317.3
+    },
+    {
+      "app": "DeepSeek Harness.exe",
+      "seconds": 248.0
     },
     {
       "app": "SystemSettings.exe",
@@ -49,20 +57,24 @@
       "seconds": 221.1
     },
     {
-      "app": "Grok Bot.exe",
-      "seconds": 189.6
-    },
-    {
       "app": "obs64.exe",
       "seconds": 171.7
     },
     {
       "app": "msedge.exe",
-      "seconds": 112.9
+      "seconds": 125.1
     },
     {
       "app": "chrome.exe",
       "seconds": 94.2
+    },
+    {
+      "app": "SearchHost.exe",
+      "seconds": 47.2
+    },
+    {
+      "app": "WindowsTerminal.exe",
+      "seconds": 44.8
     },
     {
       "app": "OBS-Studio-33.0.3-Windows-x64-Installer.exe",
@@ -71,10 +83,6 @@
     {
       "app": "wemeetapp.exe",
       "seconds": 37.7
-    },
-    {
-      "app": "WindowsTerminal.exe",
-      "seconds": 31.6
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 16:45:02",
+  "generated_at": "2026-12-06 17:01:42",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 944.1,
+  "total_active_seconds": 1006.6,
   "categories": {
     "oi_study": 0.0,
     "coding": 2.0,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 942.0
+    "other": 1004.5
   },
   "game_sessions": [],
   "top_domains": [],
@@ -28,16 +28,16 @@
       "seconds": 166.6
     },
     {
+      "app": "LockApp.exe",
+      "seconds": 113.6
+    },
+    {
       "app": "msedge.exe",
       "seconds": 101.7
     },
     {
       "app": "Grok Bot.exe",
       "seconds": 68.3
-    },
-    {
-      "app": "LockApp.exe",
-      "seconds": 51.1
     }
   ]
 }

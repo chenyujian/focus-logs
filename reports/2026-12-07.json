@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07 21:00:03",
+  "generated_at": "2026-12-07 21:15:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,19 +8,19 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 5068.7,
+  "total_active_seconds": 5682.0,
   "categories": {
-    "oi_study": 3504.5,
+    "oi_study": 4044.4,
     "coding": 1249.9,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 314.3
+    "other": 387.7
   },
   "game_sessions": [],
   "top_domains": [
     {
       "domain": "oilibaitian.cn",
-      "seconds": 2536.6,
+      "seconds": 2670.9,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -46,15 +46,15 @@
   "top_apps": [
     {
       "app": "msedge.exe",
-      "seconds": 2671.3
+      "seconds": 2800.4
+    },
+    {
+      "app": "DeepSeek Harness.exe",
+      "seconds": 1268.7
     },
     {
       "app": "devcpp.exe",
       "seconds": 1224.1
-    },
-    {
-      "app": "DeepSeek Harness.exe",
-      "seconds": 857.9
     },
     {
       "app": "Grok Bot.exe",
@@ -62,7 +62,11 @@
     },
     {
       "app": "GameViewer.exe",
-      "seconds": 62.0
+      "seconds": 71.4
+    },
+    {
+      "app": "SpeedBall.exe",
+      "seconds": 67.5
     },
     {
       "app": "explorer.exe",

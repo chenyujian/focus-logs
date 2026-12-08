@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08 21:45:05",
+  "generated_at": "2026-12-08 22:00:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,19 +8,19 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1580.2,
+  "total_active_seconds": 2436.6,
   "categories": {
-    "oi_study": 1243.1,
+    "oi_study": 2061.3,
     "coding": 0.0,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 337.1
+    "other": 375.3
   },
   "game_sessions": [],
   "top_domains": [
     {
       "domain": "www.oilibaitian.cn",
-      "seconds": 284.7,
+      "seconds": 577.0,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -46,11 +46,11 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 953.8
+      "seconds": 1479.7
     },
     {
       "app": "msedge.exe",
-      "seconds": 509.8
+      "seconds": 802.1
     },
     {
       "app": "Grok Bot.exe",

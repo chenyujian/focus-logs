@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09 20:30:02",
+  "generated_at": "2026-12-09 20:45:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 8430.0,
+  "total_active_seconds": 8600.4,
   "categories": {
     "oi_study": 5155.4,
     "coding": 786.0,
     "games": 1153.0,
     "video_entertainment": 0.0,
-    "other": 1335.6
+    "other": 1506.1
   },
   "game_sessions": [
     {
@@ -70,6 +70,10 @@
       "seconds": 334.5
     },
     {
+      "app": "LockApp.exe",
+      "seconds": 276.3
+    },
+    {
       "app": "WindowsTerminal.exe",
       "seconds": 186.6
     },
@@ -84,10 +88,6 @@
     {
       "app": "Weixin.exe",
       "seconds": 134.6
-    },
-    {
-      "app": "LockApp.exe",
-      "seconds": 106.9
     },
     {
       "app": "SystemSettings.exe",

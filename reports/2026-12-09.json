@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09 21:45:02",
+  "generated_at": "2026-12-09 22:00:02",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 10575.3,
+  "total_active_seconds": 11439.8,
   "categories": {
-    "oi_study": 7067.7,
+    "oi_study": 7866.4,
     "coding": 786.0,
     "games": 1153.0,
     "video_entertainment": 0.0,
-    "other": 1568.7
+    "other": 1634.5
   },
   "game_sessions": [
     {
@@ -33,7 +33,15 @@
   "top_domains": [
     {
       "domain": "oilibaitian.cn",
-      "seconds": 1730.3,
+      "seconds": 1732.4,
+      "category": "oi_study",
+      "browsers": [
+        "EDGE"
+      ]
+    },
+    {
+      "domain": "www.oilibaitian.cn",
+      "seconds": 493.3,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -43,11 +51,11 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 3119.6
+      "seconds": 3423.0
     },
     {
       "app": "msedge.exe",
-      "seconds": 1786.0
+      "seconds": 2282.4
     },
     {
       "app": "devcpp.exe",
@@ -74,20 +82,20 @@
       "seconds": 276.3
     },
     {
+      "app": "explorer.exe",
+      "seconds": 202.8
+    },
+    {
       "app": "WindowsTerminal.exe",
       "seconds": 186.6
     },
     {
-      "app": "explorer.exe",
-      "seconds": 174.2
+      "app": "Weixin.exe",
+      "seconds": 168.4
     },
     {
       "app": "LenovoPcManager.exe",
-      "seconds": 144.2
-    },
-    {
-      "app": "Weixin.exe",
-      "seconds": 134.6
+      "seconds": 146.5
     },
     {
       "app": "SystemSettings.exe",

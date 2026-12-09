@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09 18:30:03",
+  "generated_at": "2026-12-09 19:01:46",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 6100.5,
+  "total_active_seconds": 6243.4,
   "categories": {
-    "oi_study": 4014.9,
+    "oi_study": 4037.4,
     "coding": 786.0,
-    "games": 1099.5,
+    "games": 1147.5,
     "video_entertainment": 0.0,
-    "other": 200.2
+    "other": 272.5
   },
   "game_sessions": [
     {
@@ -22,6 +22,12 @@
       "start": "18:05",
       "end": "18:23",
       "active_seconds": 1063.7
+    },
+    {
+      "name": "DeepSeek Harness.exe",
+      "start": "18:43",
+      "end": "18:44",
+      "active_seconds": 44.9
     }
   ],
   "top_domains": [
@@ -61,7 +67,11 @@
     },
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 43.0
+      "seconds": 113.5
+    },
+    {
+      "app": "LockApp.exe",
+      "seconds": 72.4
     }
   ]
 }

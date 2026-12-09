@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09 18:00:02",
+  "generated_at": "2026-12-09 18:15:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,19 +8,26 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 4721.2,
+  "total_active_seconds": 5563.9,
   "categories": {
-    "oi_study": 3750.9,
+    "oi_study": 4014.9,
     "coding": 786.0,
-    "games": 0.0,
+    "games": 562.9,
     "video_entertainment": 0.0,
-    "other": 184.3
+    "other": 200.2
   },
-  "game_sessions": [],
+  "game_sessions": [
+    {
+      "name": "Minecraft",
+      "start": "18:05",
+      "end": "18:14",
+      "active_seconds": 534.3
+    }
+  ],
   "top_domains": [
     {
       "domain": "oilibaitian.cn",
-      "seconds": 1530.5,
+      "seconds": 1720.1,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -30,23 +37,31 @@
   "top_apps": [
     {
       "app": "msedge.exe",
-      "seconds": 1574.4
+      "seconds": 1774.8
     },
     {
       "app": "devcpp.exe",
-      "seconds": 1572.7
+      "seconds": 1607.4
     },
     {
       "app": "wemeetapp.exe",
-      "seconds": 1224.6
+      "seconds": 1255.1
+    },
+    {
+      "app": "javaw.exe",
+      "seconds": 534.3
     },
     {
       "app": "WindowsTerminal.exe",
-      "seconds": 184.6
+      "seconds": 186.6
     },
     {
       "app": "explorer.exe",
-      "seconds": 161.8
+      "seconds": 166.9
+    },
+    {
+      "app": "DeepSeek Harness.exe",
+      "seconds": 35.7
     }
   ]
 }

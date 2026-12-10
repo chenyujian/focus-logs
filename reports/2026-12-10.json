@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10 15:48:25",
+  "generated_at": "2026-12-10 16:22:27",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,15 +8,29 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 0,
+  "total_active_seconds": 182.4,
   "categories": {
-    "oi_study": 0.0,
+    "oi_study": 4.0,
     "coding": 0.0,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 0.0
+    "other": 178.4
   },
   "game_sessions": [],
-  "top_domains": [],
-  "top_apps": []
+  "top_domains": [
+    {
+      "domain": "www.msn.cn",
+      "seconds": 122.8,
+      "category": "other",
+      "browsers": [
+        "EDGE"
+      ]
+    }
+  ],
+  "top_apps": [
+    {
+      "app": "msedge.exe",
+      "seconds": 148.5
+    }
+  ]
 }

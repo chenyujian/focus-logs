@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10 16:30:03",
+  "generated_at": "2026-12-10 16:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,27 +8,42 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 608.1,
+  "total_active_seconds": 1463.8,
   "categories": {
-    "oi_study": 5.1,
+    "oi_study": 32.0,
     "coding": 0.0,
-    "games": 0.0,
+    "games": 492.8,
     "video_entertainment": 0.0,
-    "other": 603.0
+    "other": 939.0
   },
-  "game_sessions": [],
+  "game_sessions": [
+    {
+      "name": "www.crazygames.com",
+      "start": "16:36",
+      "end": "16:44",
+      "active_seconds": 492.8
+    }
+  ],
   "top_domains": [
     {
       "domain": "www.msn.cn",
-      "seconds": 414.6,
+      "seconds": 692.7,
       "category": "other",
       "browsers": [
         "EDGE"
       ]
     },
     {
+      "domain": "www.crazygames.com",
+      "seconds": 492.8,
+      "category": "games",
+      "browsers": [
+        "EDGE"
+      ]
+    },
+    {
       "domain": "newtab",
-      "seconds": 88.1,
+      "seconds": 124.1,
       "category": "other",
       "browsers": [
         "EDGE"
@@ -38,7 +53,7 @@
   "top_apps": [
     {
       "app": "msedge.exe",
-      "seconds": 508.9
+      "seconds": 1364.6
     },
     {
       "app": "Weixin.exe",

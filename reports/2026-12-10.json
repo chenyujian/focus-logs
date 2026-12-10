@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10 18:30:04",
+  "generated_at": "2026-12-10 18:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 5350.5,
+  "total_active_seconds": 6105.7,
   "categories": {
-    "oi_study": 492.9,
-    "coding": 689.7,
+    "oi_study": 518.8,
+    "coding": 829.0,
     "games": 1587.1,
     "video_entertainment": 0.0,
-    "other": 2580.8
+    "other": 3170.8
   },
   "game_sessions": [
     {
@@ -32,6 +32,14 @@
   ],
   "top_domains": [
     {
+      "domain": "www.msn.cn",
+      "seconds": 1661.8,
+      "category": "other",
+      "browsers": [
+        "EDGE"
+      ]
+    },
+    {
       "domain": "www.crazygames.com",
       "seconds": 1587.1,
       "category": "games",
@@ -40,16 +48,8 @@
       ]
     },
     {
-      "domain": "www.msn.cn",
-      "seconds": 1172.8,
-      "category": "other",
-      "browsers": [
-        "EDGE"
-      ]
-    },
-    {
       "domain": "www.oilibaitian.cn",
-      "seconds": 487.8,
+      "seconds": 513.7,
       "category": "oi_study",
       "browsers": [
         "EDGE"
@@ -57,7 +57,7 @@
     },
     {
       "domain": "newtab",
-      "seconds": 175.8,
+      "seconds": 210.8,
       "category": "other",
       "browsers": [
         "EDGE"
@@ -67,15 +67,15 @@
   "top_apps": [
     {
       "app": "msedge.exe",
-      "seconds": 3448.1
+      "seconds": 3993.9
     },
     {
       "app": "Weixin.exe",
-      "seconds": 1053.1
+      "seconds": 1122.2
     },
     {
       "app": "devcpp.exe",
-      "seconds": 682.5
+      "seconds": 821.8
     },
     {
       "app": "LockApp.exe",

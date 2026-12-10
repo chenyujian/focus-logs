@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10 17:30:04",
+  "generated_at": "2026-12-10 18:03:07",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 3551.0,
+  "total_active_seconds": 3817.4,
   "categories": {
     "oi_study": 279.0,
     "coding": 395.8,
     "games": 1587.1,
     "video_entertainment": 0.0,
-    "other": 1289.2
+    "other": 1555.6
   },
   "game_sessions": [
     {
@@ -70,12 +70,16 @@
       "seconds": 2711.7
     },
     {
+      "app": "Weixin.exe",
+      "seconds": 551.4
+    },
+    {
       "app": "devcpp.exe",
       "seconds": 390.6
     },
     {
-      "app": "Weixin.exe",
-      "seconds": 355.9
+      "app": "LockApp.exe",
+      "seconds": 70.9
     }
   ]
 }

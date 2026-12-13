@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14 00:45:04",
+  "generated_at": "2026-12-14 01:00:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,20 +8,20 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 2702.0,
+  "total_active_seconds": 3599.6,
   "categories": {
     "oi_study": 0.0,
     "coding": 0.0,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 2702.0
+    "other": 3599.6
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "LockApp.exe",
-      "seconds": 2702.0
+      "seconds": 3599.6
     }
   ]
 }

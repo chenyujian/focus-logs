@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13 21:15:03",
+  "generated_at": "2026-12-13 21:30:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 11333.1,
+  "total_active_seconds": 12164.6,
   "categories": {
-    "oi_study": 4104.6,
+    "oi_study": 4597.0,
     "coding": 476.3,
     "games": 1034.5,
     "video_entertainment": 0.0,
-    "other": 5717.7
+    "other": 6056.7
   },
   "game_sessions": [
     {
@@ -35,16 +35,20 @@
       "seconds": 1895.4
     },
     {
+      "app": "WINWORD.EXE",
+      "seconds": 1372.5
+    },
+    {
       "app": "explorer.exe",
       "seconds": 1140.0
     },
     {
-      "app": "WINWORD.EXE",
-      "seconds": 1044.3
-    },
-    {
       "app": "javaw.exe",
       "seconds": 1012.1
+    },
+    {
+      "app": "wemeetapp.exe",
+      "seconds": 695.8
     },
     {
       "app": "msedge.exe",
@@ -60,15 +64,11 @@
     },
     {
       "app": "SpeedBall.exe",
-      "seconds": 262.4
+      "seconds": 273.2
     },
     {
       "app": "ChatGPT.exe",
       "seconds": 244.0
-    },
-    {
-      "app": "wemeetapp.exe",
-      "seconds": 203.4
     },
     {
       "app": "GameViewer.exe",

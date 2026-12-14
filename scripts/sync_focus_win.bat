@@ -37,6 +37,19 @@ set "AWROOT=%LOCALAPPDATA%\Programs\ActivityWatch"
 if not exist "%AWROOT%\aw-server\aw-server.exe" goto :aw_dead
 call :ts
 >>"%LOG%" echo [%TS%] INFO self-heal: starting ActivityWatch modules (aw-qt tray cannot start on a locked session)
+tasklist /fi "imagename eq aw-server.exe" 2>nul | find /i "aw-server.exe" >nul
+if not errorlevel 1 (
+  call :ts
+  >>"%LOG%" echo [%TS%] WARN aw-server process running but API unreachable; killing hung/duplicate aw-server
+  taskkill /f /im aw-server.exe >nul 2>&1
+  call :sleep 3
+)
+tasklist /fi "imagename eq aw-qt.exe" 2>nul | find /i "aw-qt.exe" >nul
+if not errorlevel 1 (
+  call :ts
+  >>"%LOG%" echo [%TS%] INFO aw-qt running; waiting 7s for aw-qt to auto-restart aw-server
+  call :sleep 7
+)
 call :ensure_proc aw-server
 call :sleep 8
 call :ensure_proc aw-watcher-window

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14 23:36:19",
+  "generated_at": "2026-12-14 23:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,20 +8,20 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 14619.6,
+  "total_active_seconds": 16474.8,
   "categories": {
-    "oi_study": 6036.4,
-    "coding": 771.8,
+    "oi_study": 6839.9,
+    "coding": 1178.2,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 7811.4
+    "other": 8456.6
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 5122.9
+      "seconds": 5912.1
     },
     {
       "app": "GameViewer.exe",
@@ -29,27 +29,27 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 1519.3
+      "seconds": 1735.8
+    },
+    {
+      "app": "Antigravity.exe",
+      "seconds": 895.2
+    },
+    {
+      "app": "Weixin.exe",
+      "seconds": 527.6
     },
     {
       "app": "Clipchamp.exe",
       "seconds": 522.2
     },
     {
-      "app": "Weixin.exe",
-      "seconds": 500.0
-    },
-    {
-      "app": "Antigravity.exe",
-      "seconds": 488.8
+      "app": "ChatGPT.exe",
+      "seconds": 509.5
     },
     {
       "app": "explorer.exe",
-      "seconds": 339.4
-    },
-    {
-      "app": "ChatGPT.exe",
-      "seconds": 309.0
+      "seconds": 431.6
     },
     {
       "app": "devcpp.exe",
@@ -57,23 +57,27 @@
     },
     {
       "app": "LenovoPcManager.exe",
-      "seconds": 184.8
+      "seconds": 258.6
     },
     {
       "app": "LockApp.exe",
-      "seconds": 160.4
+      "seconds": 161.4
     },
     {
       "app": "SpeedBall.exe",
-      "seconds": 133.5
+      "seconds": 154.0
     },
     {
       "app": "Grok Bot.exe",
-      "seconds": 75.7
+      "seconds": 93.1
     },
     {
       "app": "msedgewebview2.exe",
       "seconds": 47.0
+    },
+    {
+      "app": "Microsoft.Media.Player.exe",
+      "seconds": 31.8
     }
   ]
 }

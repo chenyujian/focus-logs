@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16 19:32:05",
+  "generated_at": "2026-12-16 19:54:45",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 6948.9,
+  "total_active_seconds": 6949.3,
   "categories": {
     "oi_study": 4428.8,
     "coding": 1253.3,
     "games": 985.5,
     "video_entertainment": 0.0,
-    "other": 281.3
+    "other": 281.7
   },
   "game_sessions": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "app": "LockApp.exe",
-      "seconds": 46.4
+      "seconds": 46.8
     },
     {
       "app": "WindowsTerminal.exe",

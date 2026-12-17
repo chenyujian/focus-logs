@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17 19:00:04",
+  "generated_at": "2026-12-17 19:15:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,32 +8,32 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 527.8,
+  "total_active_seconds": 1321.9,
   "categories": {
-    "oi_study": 92.1,
-    "coding": 110.8,
+    "oi_study": 623.2,
+    "coding": 128.5,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 324.9
+    "other": 570.3
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
-      "app": "UGREEN NAS.exe",
-      "seconds": 204.4
+      "app": "DeepSeek Harness.exe",
+      "seconds": 623.2
     },
     {
-      "app": "Antigravity.exe",
-      "seconds": 110.8
+      "app": "UGREEN NAS.exe",
+      "seconds": 333.3
     },
     {
       "app": "msedge.exe",
-      "seconds": 103.8
+      "seconds": 194.5
     },
     {
-      "app": "DeepSeek Harness.exe",
-      "seconds": 92.1
+      "app": "Antigravity.exe",
+      "seconds": 128.5
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18 22:30:04",
+  "generated_at": "2026-12-18 22:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 7390.6,
+  "total_active_seconds": 7453.2,
   "categories": {
-    "oi_study": 3569.4,
+    "oi_study": 3591.0,
     "coding": 11.3,
     "games": 2081.4,
     "video_entertainment": 0.0,
-    "other": 1728.5
+    "other": 1769.6
   },
   "game_sessions": [
     {
@@ -34,7 +34,7 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 3290.6
+      "seconds": 3291.7
     },
     {
       "app": "javaw.exe",
@@ -42,7 +42,7 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 530.9
+      "seconds": 551.4
     },
     {
       "app": "UGREEN NAS.exe",
@@ -57,16 +57,16 @@
       "seconds": 359.8
     },
     {
+      "app": "GameViewer.exe",
+      "seconds": 97.6
+    },
+    {
       "app": "explorer.exe",
       "seconds": 95.9
     },
     {
       "app": "clash-verge.exe",
       "seconds": 58.1
-    },
-    {
-      "app": "GameViewer.exe",
-      "seconds": 56.5
     }
   ]
 }

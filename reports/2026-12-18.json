@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18 18:45:36",
+  "generated_at": "2026-12-18 19:00:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 2094.8,
+  "total_active_seconds": 2284.8,
   "categories": {
     "oi_study": 1161.5,
     "coding": 2.1,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 931.1
+    "other": 1121.2
   },
   "game_sessions": [],
   "top_domains": [],
@@ -34,6 +34,10 @@
     {
       "app": "ChatGPT.exe",
       "seconds": 262.9
+    },
+    {
+      "app": "LockApp.exe",
+      "seconds": 196.0
     },
     {
       "app": "explorer.exe",

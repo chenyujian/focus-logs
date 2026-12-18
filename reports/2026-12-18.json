@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18 17:45:04",
+  "generated_at": "2026-12-18 18:22:34",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1010.2,
+  "total_active_seconds": 1238.0,
   "categories": {
     "oi_study": 694.7,
     "coding": 0.0,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 315.5
+    "other": 543.4
   },
   "game_sessions": [],
   "top_domains": [],
@@ -24,12 +24,12 @@
       "seconds": 579.2
     },
     {
-      "app": "msedge.exe",
-      "seconds": 209.0
+      "app": "UGREEN NAS.exe",
+      "seconds": 404.6
     },
     {
-      "app": "UGREEN NAS.exe",
-      "seconds": 176.7
+      "app": "msedge.exe",
+      "seconds": 209.0
     },
     {
       "app": "explorer.exe",

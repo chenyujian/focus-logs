@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18 19:40:40",
+  "generated_at": "2026-12-18 19:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,15 +8,22 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 2452.2,
+  "total_active_seconds": 2691.3,
   "categories": {
     "oi_study": 1161.5,
     "coding": 2.1,
-    "games": 0.0,
+    "games": 209.5,
     "video_entertainment": 0.0,
-    "other": 1288.5
+    "other": 1318.1
   },
-  "game_sessions": [],
+  "game_sessions": [
+    {
+      "name": "Minecraft",
+      "start": "19:40",
+      "end": "19:44",
+      "active_seconds": 209.5
+    }
+  ],
   "top_domains": [],
   "top_apps": [
     {
@@ -25,7 +32,7 @@
     },
     {
       "app": "UGREEN NAS.exe",
-      "seconds": 437.4
+      "seconds": 441.0
     },
     {
       "app": "LockApp.exe",
@@ -33,15 +40,19 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 287.0
+      "seconds": 301.7
     },
     {
       "app": "ChatGPT.exe",
-      "seconds": 262.9
+      "seconds": 265.0
+    },
+    {
+      "app": "javaw.exe",
+      "seconds": 209.5
     },
     {
       "app": "explorer.exe",
-      "seconds": 53.7
+      "seconds": 63.0
     }
   ]
 }

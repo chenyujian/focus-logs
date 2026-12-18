@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18 18:30:05",
+  "generated_at": "2026-12-18 18:45:36",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,36 +8,36 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1660.1,
+  "total_active_seconds": 2094.8,
   "categories": {
-    "oi_study": 914.3,
+    "oi_study": 1161.5,
     "coding": 2.1,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 743.7
+    "other": 931.1
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 798.8
+      "seconds": 1041.9
     },
     {
       "app": "UGREEN NAS.exe",
-      "seconds": 404.6
+      "seconds": 432.9
     },
     {
       "app": "msedge.exe",
-      "seconds": 280.8
+      "seconds": 287.0
     },
     {
       "app": "ChatGPT.exe",
-      "seconds": 117.1
+      "seconds": 262.9
     },
     {
       "app": "explorer.exe",
-      "seconds": 46.6
+      "seconds": 53.7
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 12:45:04",
+  "generated_at": "2026-12-19 13:00:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 7809.5,
+  "total_active_seconds": 8676.2,
   "categories": {
-    "oi_study": 4129.5,
+    "oi_study": 4131.6,
     "coding": 1816.5,
-    "games": 1165.0,
+    "games": 1996.4,
     "video_entertainment": 0.0,
-    "other": 698.5
+    "other": 731.7
   },
   "game_sessions": [
     {
@@ -28,6 +28,12 @@
       "start": "11:45",
       "end": "12:03",
       "active_seconds": 1098.2
+    },
+    {
+      "name": "Minecraft",
+      "start": "12:44",
+      "end": "12:59",
+      "active_seconds": 839.6
     }
   ],
   "top_domains": [],
@@ -37,20 +43,20 @@
       "seconds": 3551.2
     },
     {
+      "app": "javaw.exe",
+      "seconds": 1996.4
+    },
+    {
       "app": "devcpp.exe",
       "seconds": 1379.2
     },
     {
-      "app": "javaw.exe",
-      "seconds": 1165.0
-    },
-    {
       "app": "msedge.exe",
-      "seconds": 591.1
+      "seconds": 611.6
     },
     {
       "app": "Weixin.exe",
-      "seconds": 510.9
+      "seconds": 524.3
     },
     {
       "app": "Antigravity.exe",
@@ -66,7 +72,7 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 58.5
+      "seconds": 59.5
     }
   ]
 }

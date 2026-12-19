@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 14:15:04",
+  "generated_at": "2026-12-19 14:30:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 12574.0,
+  "total_active_seconds": 13431.4,
   "categories": {
-    "oi_study": 5739.6,
+    "oi_study": 6309.2,
     "coding": 2386.9,
     "games": 2889.5,
     "video_entertainment": 0.0,
-    "other": 1558.0
+    "other": 1845.7
   },
   "game_sessions": [
     {
@@ -46,19 +46,19 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 4882.2
+      "seconds": 5419.6
     },
     {
       "app": "javaw.exe",
       "seconds": 2887.5
     },
     {
-      "app": "devcpp.exe",
-      "seconds": 1379.2
+      "app": "msedge.exe",
+      "seconds": 1384.6
     },
     {
-      "app": "msedge.exe",
-      "seconds": 1127.0
+      "app": "devcpp.exe",
+      "seconds": 1379.2
     },
     {
       "app": "Antigravity.exe",
@@ -66,11 +66,11 @@
     },
     {
       "app": "Weixin.exe",
-      "seconds": 751.4
+      "seconds": 772.2
     },
     {
       "app": "wemeetapp.exe",
-      "seconds": 277.0
+      "seconds": 309.2
     },
     {
       "app": "WindowsTerminal.exe",

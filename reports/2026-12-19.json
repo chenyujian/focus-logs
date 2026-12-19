@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 12:30:03",
+  "generated_at": "2026-12-19 12:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 7763.2,
+  "total_active_seconds": 7809.5,
   "categories": {
     "oi_study": 4129.5,
     "coding": 1816.5,
-    "games": 1156.8,
+    "games": 1165.0,
     "video_entertainment": 0.0,
-    "other": 660.4
+    "other": 698.5
   },
   "game_sessions": [
     {
@@ -42,15 +42,15 @@
     },
     {
       "app": "javaw.exe",
-      "seconds": 1156.8
+      "seconds": 1165.0
     },
     {
       "app": "msedge.exe",
-      "seconds": 590.8
+      "seconds": 591.1
     },
     {
       "app": "Weixin.exe",
-      "seconds": 482.1
+      "seconds": 510.9
     },
     {
       "app": "Antigravity.exe",
@@ -66,7 +66,7 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 51.3
+      "seconds": 58.5
     }
   ]
 }

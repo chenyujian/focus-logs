@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 16:15:04",
+  "generated_at": "2026-12-19 16:30:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 19290.1,
+  "total_active_seconds": 19292.5,
   "categories": {
     "oi_study": 7326.9,
     "coding": 3233.5,
-    "games": 4545.4,
+    "games": 4546.8,
     "video_entertainment": 0.0,
-    "other": 4184.4
+    "other": 4185.4
   },
   "game_sessions": [
     {
@@ -51,7 +51,7 @@
       "name": "Minecraft",
       "start": "16:00",
       "end": "16:13",
-      "active_seconds": 760.0
+      "active_seconds": 761.3
     }
   ],
   "top_domains": [],
@@ -62,7 +62,7 @@
     },
     {
       "app": "javaw.exe",
-      "seconds": 4543.3
+      "seconds": 4544.7
     },
     {
       "app": "msedge.exe",
@@ -78,7 +78,7 @@
     },
     {
       "app": "Weixin.exe",
-      "seconds": 1098.4
+      "seconds": 1099.4
     },
     {
       "app": "ChatGPT.exe",

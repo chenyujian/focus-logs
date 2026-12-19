@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 21:15:04",
+  "generated_at": "2026-12-19 21:30:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 25221.3,
+  "total_active_seconds": 26160.7,
   "categories": {
-    "oi_study": 7514.5,
-    "coding": 5612.8,
+    "oi_study": 8245.2,
+    "coding": 5810.2,
     "games": 6369.3,
     "video_entertainment": 0.0,
-    "other": 5724.7
+    "other": 5736.1
   },
   "game_sessions": [
     {
@@ -64,7 +64,7 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 6564.8
+      "seconds": 7295.5
     },
     {
       "app": "javaw.exe",
@@ -72,11 +72,11 @@
     },
     {
       "app": "devcpp.exe",
-      "seconds": 4043.8
+      "seconds": 4241.2
     },
     {
       "app": "msedge.exe",
-      "seconds": 3707.1
+      "seconds": 3712.3
     },
     {
       "app": "Antigravity.exe",
@@ -100,7 +100,7 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 249.1
+      "seconds": 250.1
     },
     {
       "app": "GameViewer.exe",

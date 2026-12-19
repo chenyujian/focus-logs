@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 19:15:04",
+  "generated_at": "2026-12-19 19:30:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,11 +8,11 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 19415.2,
+  "total_active_seconds": 20316.7,
   "categories": {
     "oi_study": 7326.9,
     "coding": 3233.5,
-    "games": 4655.7,
+    "games": 5557.1,
     "video_entertainment": 0.0,
     "other": 4199.1
   },
@@ -56,8 +56,8 @@
     {
       "name": "Minecraft",
       "start": "19:12",
-      "end": "19:14",
-      "active_seconds": 109.0
+      "end": "19:29",
+      "active_seconds": 1010.4
     }
   ],
   "top_domains": [],
@@ -68,7 +68,7 @@
     },
     {
       "app": "javaw.exe",
-      "seconds": 4653.6
+      "seconds": 5555.1
     },
     {
       "app": "msedge.exe",

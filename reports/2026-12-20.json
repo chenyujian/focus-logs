@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20 20:30:04",
+  "generated_at": "2026-12-20 20:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 12628.3,
+  "total_active_seconds": 13525.2,
   "categories": {
-    "oi_study": 8843.7,
+    "oi_study": 9317.0,
     "coding": 322.8,
-    "games": 2963.0,
+    "games": 3370.8,
     "video_entertainment": 0.0,
-    "other": 498.8
+    "other": 514.7
   },
   "game_sessions": [
     {
@@ -28,21 +28,27 @@
       "start": "17:05",
       "end": "17:31",
       "active_seconds": 1548.9
+    },
+    {
+      "name": "Minecraft",
+      "start": "20:37",
+      "end": "20:44",
+      "active_seconds": 407.7
     }
   ],
   "top_domains": [],
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 6082.8
+      "seconds": 6548.9
     },
     {
       "app": "javaw.exe",
-      "seconds": 2963.0
+      "seconds": 3370.8
     },
     {
       "app": "msedge.exe",
-      "seconds": 1518.4
+      "seconds": 1537.4
     },
     {
       "app": "devcpp.exe",
@@ -62,7 +68,7 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 64.0
+      "seconds": 67.1
     },
     {
       "app": "Gemini.exe",
@@ -78,7 +84,7 @@
     },
     {
       "app": "WINWORD.EXE",
-      "seconds": 30.3
+      "seconds": 31.3
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20 21:45:04",
+  "generated_at": "2026-12-20 22:00:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 16784.0,
+  "total_active_seconds": 17176.2,
   "categories": {
-    "oi_study": 11249.7,
+    "oi_study": 11365.5,
     "coding": 600.1,
     "games": 4251.4,
     "video_entertainment": 0.0,
-    "other": 682.7
+    "other": 959.2
   },
   "game_sessions": [
     {
@@ -48,7 +48,7 @@
     },
     {
       "app": "wemeetapp.exe",
-      "seconds": 1924.5
+      "seconds": 2040.3
     },
     {
       "app": "msedge.exe",
@@ -63,16 +63,16 @@
       "seconds": 430.3
     },
     {
+      "app": "WINWORD.EXE",
+      "seconds": 396.8
+    },
+    {
       "app": "Antigravity.exe",
       "seconds": 359.9
     },
     {
       "app": "WindowsCamera.exe",
       "seconds": 134.3
-    },
-    {
-      "app": "WINWORD.EXE",
-      "seconds": 120.3
     },
     {
       "app": "explorer.exe",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21 21:30:04",
+  "generated_at": "2026-12-21 21:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 10260.4,
+  "total_active_seconds": 11126.7,
   "categories": {
-    "oi_study": 7668.5,
-    "coding": 1074.0,
+    "oi_study": 7770.6,
+    "coding": 1800.9,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 1517.9
+    "other": 1555.2
   },
   "game_sessions": [],
   "top_domains": [],
@@ -25,11 +25,11 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 2156.5
+      "seconds": 2258.7
     },
     {
       "app": "devcpp.exe",
-      "seconds": 1261.1
+      "seconds": 1987.9
     },
     {
       "app": "GameViewer.exe",
@@ -37,7 +37,7 @@
     },
     {
       "app": "Weixin.exe",
-      "seconds": 266.3
+      "seconds": 303.5
     },
     {
       "app": "explorer.exe",

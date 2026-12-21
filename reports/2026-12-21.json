@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21 19:15:05",
+  "generated_at": "2026-12-21 19:30:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,24 +8,28 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 2801.2,
+  "total_active_seconds": 3721.1,
   "categories": {
-    "oi_study": 2108.1,
+    "oi_study": 2628.4,
     "coding": 15.6,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 677.5
+    "other": 1077.0
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 2041.4
+      "seconds": 2561.7
     },
     {
       "app": "msedge.exe",
-      "seconds": 493.3
+      "seconds": 537.9
+    },
+    {
+      "app": "GameViewer.exe",
+      "seconds": 353.8
     },
     {
       "app": "Weixin.exe",
@@ -33,7 +37,7 @@
     },
     {
       "app": "CalculatorApp.exe",
-      "seconds": 33.5
+      "seconds": 36.7
     },
     {
       "app": "explorer.exe",

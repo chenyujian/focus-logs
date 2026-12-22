@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22 20:15:05",
+  "generated_at": "2026-12-22 20:30:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 5521.3,
+  "total_active_seconds": 6106.9,
   "categories": {
     "oi_study": 375.2,
     "coding": 21.8,
     "games": 688.8,
     "video_entertainment": 0.0,
-    "other": 4435.5
+    "other": 5021.0
   },
   "game_sessions": [
     {
@@ -28,7 +28,7 @@
   "top_apps": [
     {
       "app": "LockApp.exe",
-      "seconds": 3050.0
+      "seconds": 3635.5
     },
     {
       "app": "msedge.exe",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 17:15:04",
+  "generated_at": "2026-12-23 17:30:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,9 +8,9 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 3042.4,
+  "total_active_seconds": 3647.1,
   "categories": {
-    "oi_study": 1224.8,
+    "oi_study": 1829.6,
     "coding": 1663.0,
     "games": 0.0,
     "video_entertainment": 0.0,
@@ -25,11 +25,11 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 923.9
+      "seconds": 981.7
     },
     {
       "app": "wemeetapp.exe",
-      "seconds": 327.9
+      "seconds": 874.8
     },
     {
       "app": "WindowsTerminal.exe",

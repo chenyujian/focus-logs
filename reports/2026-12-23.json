@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 21:15:04",
+  "generated_at": "2026-12-23 21:30:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 10483.6,
+  "total_active_seconds": 11336.2,
   "categories": {
-    "oi_study": 4051.6,
-    "coding": 3372.0,
+    "oi_study": 4053.7,
+    "coding": 4199.8,
     "games": 1680.6,
     "video_entertainment": 0.0,
-    "other": 1379.3
+    "other": 1402.1
   },
   "game_sessions": [
     {
@@ -28,11 +28,11 @@
   "top_apps": [
     {
       "app": "devcpp.exe",
-      "seconds": 2964.9
+      "seconds": 3254.4
     },
     {
       "app": "msedge.exe",
-      "seconds": 1731.3
+      "seconds": 1733.4
     },
     {
       "app": "javaw.exe",
@@ -47,12 +47,12 @@
       "seconds": 1135.8
     },
     {
-      "app": "explorer.exe",
-      "seconds": 470.1
+      "app": "WindowsTerminal.exe",
+      "seconds": 796.9
     },
     {
-      "app": "WindowsTerminal.exe",
-      "seconds": 258.8
+      "app": "explorer.exe",
+      "seconds": 470.1
     },
     {
       "app": "LockApp.exe",
@@ -68,7 +68,7 @@
     },
     {
       "app": "Weixin.exe",
-      "seconds": 102.8
+      "seconds": 125.6
     },
     {
       "app": "SpeedBall.exe",

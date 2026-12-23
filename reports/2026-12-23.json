@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 16:45:04",
+  "generated_at": "2026-12-23 17:00:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,36 +8,40 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1431.7,
+  "total_active_seconds": 2212.6,
   "categories": {
-    "oi_study": 531.0,
-    "coding": 780.1,
+    "oi_study": 1039.0,
+    "coding": 1023.2,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 120.7
+    "other": 150.5
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "devcpp.exe",
-      "seconds": 744.5
+      "seconds": 942.4
     },
     {
       "app": "msedge.exe",
-      "seconds": 384.4
+      "seconds": 745.3
     },
     {
       "app": "wemeetapp.exe",
-      "seconds": 163.2
-    },
-    {
-      "app": "Weixin.exe",
-      "seconds": 43.2
+      "seconds": 316.5
     },
     {
       "app": "WindowsTerminal.exe",
-      "seconds": 35.6
+      "seconds": 80.8
+    },
+    {
+      "app": "Weixin.exe",
+      "seconds": 48.3
+    },
+    {
+      "app": "explorer.exe",
+      "seconds": 41.2
     }
   ]
 }

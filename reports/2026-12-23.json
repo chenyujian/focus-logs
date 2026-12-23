@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 19:19:15",
+  "generated_at": "2026-12-23 19:30:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 6987.8,
+  "total_active_seconds": 7534.8,
   "categories": {
-    "oi_study": 2733.8,
-    "coding": 2310.9,
+    "oi_study": 2743.1,
+    "coding": 2496.4,
     "games": 1680.6,
     "video_entertainment": 0.0,
-    "other": 262.4
+    "other": 614.6
   },
   "game_sessions": [
     {
@@ -35,16 +35,24 @@
       "seconds": 1680.6
     },
     {
+      "app": "msedge.exe",
+      "seconds": 1451.7
+    },
+    {
       "app": "wemeetapp.exe",
       "seconds": 1425.7
     },
     {
-      "app": "msedge.exe",
-      "seconds": 1341.3
+      "app": "Antigravity.exe",
+      "seconds": 185.5
     },
     {
       "app": "explorer.exe",
-      "seconds": 115.1
+      "seconds": 146.2
+    },
+    {
+      "app": "ChatGPT.exe",
+      "seconds": 132.6
     },
     {
       "app": "WindowsTerminal.exe",
@@ -52,7 +60,11 @@
     },
     {
       "app": "Weixin.exe",
-      "seconds": 74.0
+      "seconds": 99.7
+    },
+    {
+      "app": "SystemSettings.exe",
+      "seconds": 50.5
     }
   ]
 }

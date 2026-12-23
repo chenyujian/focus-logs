@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 21:30:04",
+  "generated_at": "2026-12-23 21:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 11336.2,
+  "total_active_seconds": 12158.4,
   "categories": {
-    "oi_study": 4053.7,
-    "coding": 4199.8,
+    "oi_study": 4226.9,
+    "coding": 4725.2,
     "games": 1680.6,
     "video_entertainment": 0.0,
-    "other": 1402.1
+    "other": 1525.7
   },
   "game_sessions": [
     {
@@ -28,11 +28,11 @@
   "top_apps": [
     {
       "app": "devcpp.exe",
-      "seconds": 3254.4
+      "seconds": 3408.0
     },
     {
       "app": "msedge.exe",
-      "seconds": 1733.4
+      "seconds": 2021.9
     },
     {
       "app": "javaw.exe",
@@ -43,12 +43,12 @@
       "seconds": 1425.7
     },
     {
-      "app": "DeepSeek Harness.exe",
-      "seconds": 1135.8
+      "app": "WindowsTerminal.exe",
+      "seconds": 1168.8
     },
     {
-      "app": "WindowsTerminal.exe",
-      "seconds": 796.9
+      "app": "DeepSeek Harness.exe",
+      "seconds": 1135.8
     },
     {
       "app": "explorer.exe",
@@ -63,12 +63,12 @@
       "seconds": 185.5
     },
     {
-      "app": "ChatGPT.exe",
-      "seconds": 133.7
+      "app": "Weixin.exe",
+      "seconds": 133.8
     },
     {
-      "app": "Weixin.exe",
-      "seconds": 125.6
+      "app": "ChatGPT.exe",
+      "seconds": 133.7
     },
     {
       "app": "SpeedBall.exe",

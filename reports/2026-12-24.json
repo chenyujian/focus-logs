@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24 21:30:04",
+  "generated_at": "2026-12-24 21:45:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,20 +8,20 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 7939.3,
+  "total_active_seconds": 8373.6,
   "categories": {
-    "oi_study": 3523.0,
-    "coding": 782.7,
+    "oi_study": 3889.4,
+    "coding": 803.2,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 3633.6
+    "other": 3681.0
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "msedge.exe",
-      "seconds": 2784.7
+      "seconds": 2875.2
     },
     {
       "app": "LockApp.exe",
@@ -29,11 +29,11 @@
     },
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 1273.9
+      "seconds": 1596.3
     },
     {
       "app": "devcpp.exe",
-      "seconds": 782.7
+      "seconds": 803.2
     },
     {
       "app": "Weixin.exe",
@@ -41,7 +41,7 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 158.9
+      "seconds": 160.0
     },
     {
       "app": "Grok Bot.exe",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25 15:15:04",
+  "generated_at": "2026-12-25 15:30:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,15 +8,22 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 6414.4,
+  "total_active_seconds": 7047.8,
   "categories": {
-    "oi_study": 3926.5,
+    "oi_study": 4026.1,
     "coding": 336.9,
-    "games": 0.0,
+    "games": 512.8,
     "video_entertainment": 0.0,
-    "other": 2151.0
+    "other": 2171.9
   },
-  "game_sessions": [],
+  "game_sessions": [
+    {
+      "name": "msedge.exe (我的世界：开局全是地雷?通关MC! | Watch 和另外 )",
+      "start": "15:16",
+      "end": "15:29",
+      "active_seconds": 512.8
+    }
+  ],
   "top_domains": [],
   "top_apps": [
     {
@@ -25,11 +32,11 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 1966.8
+      "seconds": 2577.2
     },
     {
       "app": "devcpp.exe",
-      "seconds": 685.9
+      "seconds": 708.9
     },
     {
       "app": "Weixin.exe",

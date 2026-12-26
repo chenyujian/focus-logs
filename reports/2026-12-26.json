@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26 12:15:05",
+  "generated_at": "2026-12-26 12:30:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 7025.9,
+  "total_active_seconds": 7364.5,
   "categories": {
     "oi_study": 5226.6,
-    "coding": 424.0,
+    "coding": 648.9,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 1375.4
+    "other": 1489.0
   },
   "game_sessions": [],
   "top_domains": [],
@@ -28,20 +28,20 @@
       "seconds": 856.1
     },
     {
+      "app": "ChatGPT.exe",
+      "seconds": 770.8
+    },
+    {
       "app": "Antigravity.exe",
       "seconds": 682.2
     },
     {
-      "app": "ChatGPT.exe",
-      "seconds": 658.1
+      "app": "devcpp.exe",
+      "seconds": 298.1
     },
     {
       "app": "wmplayer.exe",
       "seconds": 270.4
-    },
-    {
-      "app": "devcpp.exe",
-      "seconds": 73.2
     },
     {
       "app": "Weixin.exe",

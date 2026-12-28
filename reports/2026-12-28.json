@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28 19:00:05",
+  "generated_at": "2026-12-28 19:15:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,28 +8,28 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1851.5,
+  "total_active_seconds": 2397.8,
   "categories": {
-    "oi_study": 1039.3,
+    "oi_study": 1438.2,
     "coding": 3.2,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 809.0
+    "other": 956.5
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 1039.3
+      "seconds": 1438.2
+    },
+    {
+      "app": "LockApp.exe",
+      "seconds": 273.1
     },
     {
       "app": "CZUR Lens.exe",
       "seconds": 236.8
-    },
-    {
-      "app": "LockApp.exe",
-      "seconds": 161.5
     },
     {
       "app": "CZUR_Lens_Setup_RLS_V1.0.260818.Build.1015.tmp",
@@ -37,11 +37,11 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 122.0
+      "seconds": 140.8
     },
     {
       "app": "Weixin.exe",
-      "seconds": 89.5
+      "seconds": 91.6
     }
   ]
 }

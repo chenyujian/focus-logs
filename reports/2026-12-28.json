@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28 19:45:04",
+  "generated_at": "2026-12-28 20:00:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,24 +8,28 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 4096.3,
+  "total_active_seconds": 4804.7,
   "categories": {
-    "oi_study": 2573.8,
+    "oi_study": 2893.5,
     "coding": 3.2,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 1519.3
+    "other": 1908.0
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 2573.8
+      "seconds": 2893.5
     },
     {
       "app": "msedge.exe",
-      "seconds": 470.6
+      "seconds": 471.7
+    },
+    {
+      "app": "Orca.exe",
+      "seconds": 294.2
     },
     {
       "app": "LockApp.exe",
@@ -37,15 +41,15 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 231.8
+      "seconds": 235.2
+    },
+    {
+      "app": "Weixin.exe",
+      "seconds": 177.5
     },
     {
       "app": "CZUR_Lens_Setup_RLS_V1.0.260818.Build.1015.tmp",
       "seconds": 159.6
-    },
-    {
-      "app": "Weixin.exe",
-      "seconds": 91.6
     },
     {
       "app": "SpeedBall.exe",

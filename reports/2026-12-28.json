@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28 20:45:04",
+  "generated_at": "2026-12-28 21:00:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 7375.4,
+  "total_active_seconds": 8230.9,
   "categories": {
     "oi_study": 3263.5,
-    "coding": 314.8,
+    "coding": 755.1,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 3797.1
+    "other": 4212.2
   },
   "game_sessions": [],
   "top_domains": [],
@@ -24,16 +24,16 @@
       "seconds": 3263.5
     },
     {
+      "app": "msedge.exe",
+      "seconds": 1467.8
+    },
+    {
       "app": "mspaint.exe",
       "seconds": 1203.3
     },
     {
-      "app": "msedge.exe",
-      "seconds": 1052.6
-    },
-    {
       "app": "devcpp.exe",
-      "seconds": 314.8
+      "seconds": 572.3
     },
     {
       "app": "Orca.exe",
@@ -54,6 +54,10 @@
     {
       "app": "Weixin.exe",
       "seconds": 193.1
+    },
+    {
+      "app": "WindowsTerminal.exe",
+      "seconds": 182.8
     },
     {
       "app": "CZUR_Lens_Setup_RLS_V1.0.260818.Build.1015.tmp",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 21:30:04",
+  "generated_at": "2026-12-29 21:45:03",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,36 +8,44 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1406.0,
+  "total_active_seconds": 2260.7,
   "categories": {
-    "oi_study": 868.6,
+    "oi_study": 1386.0,
     "coding": 247.9,
     "games": 0.0,
     "video_entertainment": 0.0,
-    "other": 289.4
+    "other": 626.8
   },
   "game_sessions": [],
   "top_domains": [],
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 751.1
+      "seconds": 1233.3
+    },
+    {
+      "app": "msedge.exe",
+      "seconds": 354.2
+    },
+    {
+      "app": "Weixin.exe",
+      "seconds": 244.6
     },
     {
       "app": "devcpp.exe",
       "seconds": 235.5
     },
     {
-      "app": "msedge.exe",
-      "seconds": 228.2
-    },
-    {
-      "app": "Weixin.exe",
-      "seconds": 142.5
+      "app": "Orca.exe",
+      "seconds": 67.1
     },
     {
       "app": "explorer.exe",
-      "seconds": 33.2
+      "seconds": 58.0
+    },
+    {
+      "app": "GaomonTablet.exe",
+      "seconds": 45.4
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31 21:30:04",
+  "generated_at": "2026-12-31 21:45:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,9 +8,9 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 1754.2,
+  "total_active_seconds": 2671.1,
   "categories": {
-    "oi_study": 148.5,
+    "oi_study": 1065.5,
     "coding": 1.1,
     "games": 1568.3,
     "video_entertainment": 0.0,
@@ -32,7 +32,7 @@
     },
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 148.5
+      "seconds": 1065.5
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 16:15:05",
+  "generated_at": "2027-01-01 16:34:23",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,11 +8,11 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 10675.7,
+  "total_active_seconds": 11197.7,
   "categories": {
-    "oi_study": 1166.5,
+    "oi_study": 1168.6,
     "coding": 9.2,
-    "games": 8915.6,
+    "games": 9435.6,
     "video_entertainment": 0.0,
     "other": 584.4
   },
@@ -26,19 +26,19 @@
     {
       "name": "Minecraft",
       "start": "14:08",
-      "end": "16:15",
-      "active_seconds": 6190.5
+      "end": "16:23",
+      "active_seconds": 6701.0
     }
   ],
   "top_domains": [],
   "top_apps": [
     {
       "app": "javaw.exe",
-      "seconds": 8803.5
+      "seconds": 9294.3
     },
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 1166.5
+      "seconds": 1168.6
     },
     {
       "app": "msedge.exe",
@@ -50,7 +50,7 @@
     },
     {
       "app": "WindowsTerminal.exe",
-      "seconds": 107.9
+      "seconds": 137.1
     },
     {
       "app": "explorer.exe",

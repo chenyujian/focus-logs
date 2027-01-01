@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 14:15:05",
+  "generated_at": "2027-01-01 14:30:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 3686.4,
+  "total_active_seconds": 4475.9,
   "categories": {
-    "oi_study": 174.4,
+    "oi_study": 616.6,
     "coding": 9.2,
-    "games": 3042.1,
+    "games": 3323.0,
     "video_entertainment": 0.0,
-    "other": 460.7
+    "other": 527.2
   },
   "game_sessions": [
     {
@@ -26,27 +26,27 @@
     {
       "name": "Minecraft",
       "start": "14:08",
-      "end": "14:14",
-      "active_seconds": 353.5
+      "end": "14:28",
+      "active_seconds": 622.9
     }
   ],
   "top_domains": [],
   "top_apps": [
     {
       "app": "javaw.exe",
-      "seconds": 3042.1
+      "seconds": 3293.5
+    },
+    {
+      "app": "DeepSeek Harness.exe",
+      "seconds": 616.6
+    },
+    {
+      "app": "msedge.exe",
+      "seconds": 226.3
     },
     {
       "app": "SpeedBall.exe",
       "seconds": 214.2
-    },
-    {
-      "app": "msedge.exe",
-      "seconds": 183.8
-    },
-    {
-      "app": "DeepSeek Harness.exe",
-      "seconds": 174.4
     }
   ]
 }

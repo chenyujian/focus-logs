@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 13:30:05",
+  "generated_at": "2027-01-02 13:45:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 2656.4,
+  "total_active_seconds": 3351.0,
   "categories": {
-    "oi_study": 657.8,
+    "oi_study": 894.2,
     "coding": 0.0,
-    "games": 394.4,
+    "games": 617.0,
     "video_entertainment": 0.0,
-    "other": 1604.2
+    "other": 1839.8
   },
   "game_sessions": [
     {
@@ -28,29 +28,39 @@
       "start": "13:19",
       "end": "13:21",
       "active_seconds": 62.8
+    },
+    {
+      "name": "Plain Craft Launcher 2.exe",
+      "start": "13:29",
+      "end": "13:34",
+      "active_seconds": 227.3
     }
   ],
   "top_domains": [],
   "top_apps": [
     {
       "app": "msedge.exe",
-      "seconds": 1405.6
+      "seconds": 1467.4
     },
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 459.0
+      "seconds": 695.4
+    },
+    {
+      "app": "GameViewer.exe",
+      "seconds": 321.6
     },
     {
       "app": "javaw.exe",
       "seconds": 263.9
     },
     {
-      "app": "wemeetapp.exe",
-      "seconds": 198.8
+      "app": "Plain Craft Launcher 2.exe",
+      "seconds": 234.5
     },
     {
-      "app": "GameViewer.exe",
-      "seconds": 147.8
+      "app": "wemeetapp.exe",
+      "seconds": 198.8
     },
     {
       "app": "explorer.exe",

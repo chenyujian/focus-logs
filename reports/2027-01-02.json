@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 14:45:04",
+  "generated_at": "2027-01-02 15:00:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 6650.0,
+  "total_active_seconds": 7526.2,
   "categories": {
-    "oi_study": 2584.6,
-    "coding": 191.7,
-    "games": 1046.7,
+    "oi_study": 3235.5,
+    "coding": 207.2,
+    "games": 1171.1,
     "video_entertainment": 0.0,
-    "other": 2827.1
+    "other": 2912.4
   },
   "game_sessions": [
     {
@@ -28,33 +28,39 @@
       "start": "14:26",
       "end": "14:40",
       "active_seconds": 799.5
+    },
+    {
+      "name": "Minecraft",
+      "start": "14:57",
+      "end": "15:00",
+      "active_seconds": 124.4
     }
   ],
   "top_domains": [],
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 2358.9
+      "seconds": 3009.8
     },
     {
       "app": "msedge.exe",
-      "seconds": 1635.1
+      "seconds": 1676.3
     },
     {
       "app": "java.exe",
-      "seconds": 799.5
+      "seconds": 923.9
     },
     {
       "app": "GameViewer.exe",
       "seconds": 448.1
     },
     {
-      "app": "javaw.exe",
-      "seconds": 263.9
+      "app": "Plain Craft Launcher 2.exe",
+      "seconds": 266.4
     },
     {
-      "app": "Plain Craft Launcher 2.exe",
-      "seconds": 241.7
+      "app": "javaw.exe",
+      "seconds": 263.9
     },
     {
       "app": "wemeetapp.exe",
@@ -74,7 +80,7 @@
     },
     {
       "app": "Weixin.exe",
-      "seconds": 33.3
+      "seconds": 52.9
     }
   ]
 }

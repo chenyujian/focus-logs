@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 19:50:32",
+  "generated_at": "2027-01-02 20:00:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 12636.6,
+  "total_active_seconds": 12969.2,
   "categories": {
-    "oi_study": 4945.4,
-    "coding": 1029.8,
+    "oi_study": 4966.5,
+    "coding": 1058.1,
     "games": 3382.0,
     "video_entertainment": 0.0,
-    "other": 3279.4
+    "other": 3562.6
   },
   "game_sessions": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 2105.2
+      "seconds": 2284.4
     },
     {
       "app": "devcpp.exe",
@@ -65,12 +65,12 @@
       "seconds": 491.3
     },
     {
-      "app": "wemeetapp.exe",
-      "seconds": 293.6
+      "app": "explorer.exe",
+      "seconds": 305.9
     },
     {
-      "app": "explorer.exe",
-      "seconds": 276.5
+      "app": "wemeetapp.exe",
+      "seconds": 293.6
     },
     {
       "app": "Plain Craft Launcher 2.exe",
@@ -85,20 +85,24 @@
       "seconds": 231.9
     },
     {
+      "app": "Antigravity.exe",
+      "seconds": 220.0
+    },
+    {
       "app": "Orca.exe",
       "seconds": 202.6
     },
     {
-      "app": "Antigravity.exe",
-      "seconds": 191.7
+      "app": "LockApp.exe",
+      "seconds": 62.1
     },
     {
       "app": "Weixin.exe",
-      "seconds": 52.9
+      "seconds": 55.7
     },
     {
-      "app": "LockApp.exe",
-      "seconds": 48.9
+      "app": "UGREEN NAS.exe",
+      "seconds": 47.0
     }
   ]
 }

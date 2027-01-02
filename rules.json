@@ -94,8 +94,6 @@
         "store.steampowered.com"
       ],
       "apps": [
-        "minecraft.exe",
-        "minecraftlauncher.exe",
         "steam.exe",
         "steamwebhelper.exe",
         "wegame.exe",

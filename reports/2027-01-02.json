@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 15:45:04",
+  "generated_at": "2027-01-02 16:00:04",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 10065.9,
+  "total_active_seconds": 10878.3,
   "categories": {
-    "oi_study": 4328.4,
-    "coding": 641.0,
+    "oi_study": 4918.3,
+    "coding": 824.4,
     "games": 1964.0,
     "video_entertainment": 0.0,
-    "other": 3132.6
+    "other": 3171.8
   },
   "game_sessions": [
     {
@@ -40,27 +40,27 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 4044.0
+      "seconds": 4387.4
     },
     {
       "app": "msedge.exe",
-      "seconds": 1819.4
+      "seconds": 2083.5
     },
     {
       "app": "java.exe",
       "seconds": 1716.8
     },
     {
+      "app": "devcpp.exe",
+      "seconds": 581.2
+    },
+    {
       "app": "GameViewer.exe",
       "seconds": 490.3
     },
     {
-      "app": "devcpp.exe",
-      "seconds": 435.8
-    },
-    {
       "app": "wemeetapp.exe",
-      "seconds": 270.0
+      "seconds": 289.5
     },
     {
       "app": "Plain Craft Launcher 2.exe",
@@ -72,7 +72,7 @@
     },
     {
       "app": "explorer.exe",
-      "seconds": 257.7
+      "seconds": 259.8
     },
     {
       "app": "Orca.exe",
@@ -85,6 +85,10 @@
     {
       "app": "Weixin.exe",
       "seconds": 52.9
+    },
+    {
+      "app": "WindowsTerminal.exe",
+      "seconds": 51.5
     }
   ]
 }

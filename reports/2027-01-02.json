@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 20:00:05",
+  "generated_at": "2027-01-02 20:15:05",
   "afk_filtered": true,
   "watchers": {
     "window": 1,
@@ -8,13 +8,13 @@
     "chrome_web": 2,
     "edge_web": 0
   },
-  "total_active_seconds": 12969.2,
+  "total_active_seconds": 13771.6,
   "categories": {
-    "oi_study": 4966.5,
-    "coding": 1058.1,
+    "oi_study": 5247.0,
+    "coding": 1263.2,
     "games": 3382.0,
     "video_entertainment": 0.0,
-    "other": 3562.6
+    "other": 3879.4
   },
   "game_sessions": [
     {
@@ -46,7 +46,7 @@
   "top_apps": [
     {
       "app": "DeepSeek Harness.exe",
-      "seconds": 4410.4
+      "seconds": 4637.5
     },
     {
       "app": "java.exe",
@@ -54,11 +54,11 @@
     },
     {
       "app": "msedge.exe",
-      "seconds": 2284.4
+      "seconds": 2506.9
     },
     {
       "app": "devcpp.exe",
-      "seconds": 606.2
+      "seconds": 783.0
     },
     {
       "app": "GameViewer.exe",
@@ -82,27 +82,27 @@
     },
     {
       "app": "WindowsTerminal.exe",
-      "seconds": 231.9
+      "seconds": 240.3
     },
     {
       "app": "Antigravity.exe",
-      "seconds": 220.0
+      "seconds": 240.0
     },
     {
       "app": "Orca.exe",
       "seconds": 202.6
     },
     {
+      "app": "Weixin.exe",
+      "seconds": 202.4
+    },
+    {
       "app": "LockApp.exe",
       "seconds": 62.1
     },
     {
-      "app": "Weixin.exe",
-      "seconds": 55.7
-    },
-    {
       "app": "UGREEN NAS.exe",
-      "seconds": 47.0
+      "seconds": 48.0
     }
   ]
 }
